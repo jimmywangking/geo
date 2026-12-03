@@ -1,0 +1,10 @@
+{
+  "name": "borongda-ai-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "博荣达智能科技官网（静态页面 + GEO 抓取接口）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

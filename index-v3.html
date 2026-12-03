@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html data-page-node-id="CqgMiChKU585hUMtDuXg8m" lang="zh-CN"><head data-page-node-id="XRlKX0hwxBPw07XuamCnuT">
+<meta data-page-node-id="MNT3wPxbBGGKuUTh2303Wd" charset="utf-8">
+<meta data-page-node-id="MkERGCZpKfpU2cujRdU4Il" name="viewport" content="width=device-width, initial-scale=1">
+<title data-page-node-id="TKEW15GvT0mm3jbVRPk3EZ" data-pnid-children="mHKDVCLiZC7cClzekcUi0K">博荣达智能科技（大连）有限公司 · AI 通识培训 · 企业 AI 赋能 · 智能体落地</title>
+<meta data-page-node-id="Pq2t45TTwoiOSGr5ZZEB5T" name="description" content="博荣达智能科技（大连）有限公司，专注 AI 通识教育培训、企业 AI 赋能咨询、企业智能体落地。创始团队 985 高校毕业、20 年大连国内外大厂软件架构开发与管理经验。欢迎洽谈合作。">
+<link data-page-node-id="OvZMBHvotyYE2JYLkzFanT" rel="icon" href="assets/images/favicon.png" type="image/png">
+<link data-page-node-id="s9xc5TSaAki4Z1pIn3zGRT" rel="stylesheet" href="assets/css/style.css">
+<style data-page-node-id="pruEbMY3rCCeQL9MzWZfUn" data-pnid-children="dCQKorZidvRhV9q160Pmf3">
+/* ===== 讲师资质（仅 v2 生效，不改原 style.css） ===== */
+.cert-intro{max-width:820px;margin:-24px auto 40px;text-align:center;color:var(--ink2);font-size:14.5px;line-height:1.9;}
+.cert-intro b{color:var(--accent);font-weight:600;}
+.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch;}
+.cert-card.case-img{display:flex;flex-direction:column;padding:12px 12px 0;background:rgba(255,255,255,.04);}
+.cert-card.case-img img{
+  display:block;width:100%;aspect-ratio:1/1;height:auto;
+  object-fit:fill;object-position:center center;
+  background:#f5f7fa;border-radius:8px;transition:transform .4s;
+}
+.cert-card.case-img:hover img{transform:scale(1.03);}
+.cert-card figcaption{display:flex;flex-direction:column;gap:3px;padding:12px 6px 14px;line-height:1.5;background:transparent;border:0;text-align:center;}
+.cert-card figcaption strong{font-size:14px;color:var(--ink);font-weight:700;}
+.cert-card figcaption span{font-size:12.5px;color:var(--ink2);}
+.cert-card figcaption em{font-size:11.5px;color:var(--accent);font-style:normal;}
+@media (max-width:1024px){.cert-grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:480px){.cert-grid{grid-template-columns:1fr;}}
+/* ===== header 品牌名：银白发光字（仅顶部 brand 生效，不动 footer） ===== */
+.nav .brand .brand-name{color:#eaf4ff!important;text-shadow:0 0 6px rgba(255,255,255,.95),0 0 16px rgba(150,215,255,.8),0 0 30px rgba(90,165,255,.55)!important;}
+.nav .brand .brand-name small{color:#dcecff!important;background:transparent!important;box-shadow:none!important;padding:0!important;text-shadow:0 0 6px rgba(255,255,255,.9),0 0 14px rgba(150,215,255,.75),0 0 24px rgba(90,165,255,.5)!important;}
+.nav .brand .brand-mark{box-shadow:0 0 8px rgba(255,255,255,.9),0 0 18px rgba(150,215,255,.75),0 0 32px rgba(90,165,255,.55)!important;}
+.nav .brand .brand-mark img{filter:drop-shadow(0 0 5px rgba(255,255,255,.9)) drop-shadow(0 0 12px rgba(150,215,255,.8)) drop-shadow(0 0 20px rgba(90,165,255,.6))!important;}
+.footer-friendlinks{display:flex;flex-direction:column;gap:13px;font-size:14px;line-height:1.5;}
+.footer-friendlinks .friend-label{color:#fff;font-weight:700;font-size:14px;margin-bottom:2px;}
+.footer-friendlinks a{color:rgba(255,255,255,.7);transition:color .2s;}
+.footer-friendlinks a:hover{color:#fff;}
+.footer-friendlinks a small{font-size:11px;color:rgba(255,255,255,.38);margin-left:4px;}
+.footer-contact{display:flex;flex-direction:column;gap:8px;margin-top:4px;font-size:13px;color:rgba(255,255,255,.7);}
+.footer-qr{display:block;width:116px;height:116px;object-fit:contain;background:#fff;padding:6px;border-radius:8px;}
+@media (max-width:480px){.footer-qr{width:100px;height:100px;}}
+</style>
+</head>
+<body data-page-node-id="rAPWsVTlsJzuLksx5nmljY">
+
+<!-- ============ 全局背景层：渐变 + 光斑 + 粒子 ============ -->
+<div data-page-node-id="8iB4bMqZfCBMhoyA2ZSbdp" class="bg-layer" aria-hidden="true">
+  <div data-page-node-id="YpGoJ0XCwQLIsvknMF0IxV" class="bg-orb bg-orb-a"></div>
+  <div data-page-node-id="M00GDpWOxpe2Gu0nyqCsRd" class="bg-orb bg-orb-b"></div>
+  <canvas data-page-node-id="bVqPebpvzGlIf4Rmq6sk9n" id="particles"></canvas>
+</div>
+
+<!-- ============ 导航 ============ -->
+<header data-page-node-id="10OlGO3AgrfGhM0RChBNq9" class="nav" id="nav">
+  <div data-page-node-id="2XpwZqg3kVHoyNMMiyWGQv" class="nav-inner">
+    <a data-page-node-id="FW4OcOFLy8iQbgh4PN5C3f" class="brand" href="#home">
+      <span data-page-node-id="rvbfyoGJT3HHYDq1dnqOzs" class="brand-mark" aria-hidden="true">
+        <img data-page-node-id="ny7Jhk43hDDLNROR7h6oTi" src="assets/images/robot-logo.png" alt="博荣达智能科技Logo" style="width:40px;height:40px;border-radius:11px;object-fit:cover;display:block">
+      </span>
+      <span data-page-node-id="04qXdiiCjR6ivhNB5ud1gG" class="brand-name" style="color:#00B0F0;font-weight:700;text-align:center">博荣达智能科技<small data-page-node-id="EDCxoiSK530hFko4tQQK1g" style="font-size:16px;font-weight:700;text-align:center;color:#00B0F0;font-style:normal;text-decoration-line:none">Borongda AI</small></span>
+    </a>
+    <nav data-page-node-id="8e9nucGwqkVV8ybsp4XOmG" class="nav-links" id="navLinks">
+      <a data-page-node-id="Ek8pVIGbojMOEnXCCueVdg" href="#home" class="active">首页</a>
+      <a data-page-node-id="dJ2kQSb9tltE97OR4sfoMa" href="#about">关于我们</a>
+      <a data-page-node-id="2OBWnHfQTLCAoX1N14omeX" href="#products">产品中心</a>
+      <a data-page-node-id="tpbiCIhVxBOCcqRBbaZSPR" href="#cases">案例展示</a>
+      <a data-page-node-id="JQmGzmGFWtYZEWpdqFXMwi" href="#news">新闻资讯</a>
+      <a data-page-node-id="rQuVvB13WC3NW3BpQ9uI3C" href="#contact">联系我们</a>
+      <a data-page-node-id="kZSFa3dUsftT1R2J7ZFfGi" href="#contact" class="btn btn-nav">洽谈合作</a>
+    </nav>
+    <button data-page-node-id="HWH56y7QuYrhO9LrQfSbkx" class="menu-btn" id="menuBtn" aria-label="菜单">
+      <span data-page-node-id="s9ZP5wLhs6yxgfdKP8k9tz"></span><span data-page-node-id="9xHa68PkLEIJeJGQCw2WuJ"></span><span data-page-node-id="HJIxcfG23RA6f28sc6QW5U"></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ Hero ============ -->
+<section data-page-node-id="A7Yr4vI89mfFXGOwiQ9caH" class="hero" id="home">
+  <div data-page-node-id="JgmhzKaoTpLZfpV9z0DURK" class="hero-bg" aria-hidden="true"></div>
+  <div data-page-node-id="wF0n2f3EX4FpWgFQ93ZBTe" class="hero-inner hero-split">
+    <div data-page-node-id="W4GDD8HImzaKdhB2zUlxGO" class="hero-copy">
+      <div data-page-node-id="ae9Jw8AFgJTz0H7ZC0PHlR" class="hero-badge">AI · 通识教育 ／ 赋能咨询 ／ 智能体落地</div>
+      <h1 data-page-node-id="F4rrw6EzUvpsGlIaFJ05ZE">让 <span data-page-node-id="9FdFdLEGpLtpCEdBK7nAbn" class="hl">AI</span> 真正<br data-page-node-id="DVSaZVMEOIQEmgTGNQvYP6">落到企业业务里</h1>
+      <p data-page-node-id="DZDm10m8RYX1KZUarL3Yzd" class="hero-sub">博荣达智能科技（大连）有限公司<br data-page-node-id="8DRBYlyMFmfdb5mdQ5JTX9">—— 帮企业把人工智能从「概念」变成「能用、好用、用得值」的实际生产力。</p>
+      <div data-page-node-id="UOMpxI8ydP9ZRLlirddftL" class="hero-tags">
+        <span data-page-node-id="yUqsvzeBHJitWNGEPVoNpv">AI 通识教育培训</span>
+        <span data-page-node-id="yMWpFwkGOsGUnk8akbOfox">企业 AI 赋能咨询</span>
+        <span data-page-node-id="xneFyjYlOATAAJiVnZR9xG">企业智能体落地</span>
+      </div>
+      <div data-page-node-id="LZoxMbhbgR2r0IruIsemeB" class="hero-cta">
+        <a data-page-node-id="ieKSZhvRTY5sbmFLgaHa5Q" href="#products" class="btn btn-primary">了解产品与服务</a>
+        <a data-page-node-id="PqFdwqIMPu6SKCX64o8ObX" href="#contact" class="btn btn-ghost">洽谈合作 →</a>
+      </div>
+      <div data-page-node-id="ND8kO06Jds9DBpYOVeEvMT" class="hero-stats">
+        <div data-page-node-id="gUnplYBaGCu2IKqPHdbXDe" class="stat"><b data-page-node-id="MEbmWLaDzaLF6CvSxqVqHj">20<em data-page-node-id="S0jr6IWFGGglZXzISKF0Ij">年</em></b><span data-page-node-id="kqdgtG1lPhZyRlroOsMXl5">软件架构开发与管理</span></div>
+        <div data-page-node-id="KdPrWXbHGNEQdfloSm6Lgh" class="stat"><b data-page-node-id="enF8k4B36ECGoAiXaz4ihu">985</b><span data-page-node-id="cxwPKHwFOR0tgjk1Lr4ymk">名校创始团队</span></div>
+        <div data-page-node-id="R86CE0o0YZty8K63FeG92M" class="stat"><b data-page-node-id="2z7dJWXDMEC6zVdVKgx7gl">3</b><span data-page-node-id="PBb09gLjyGfBPROaVOdADy">大核心业务板块</span></div>
+      </div>
+    </div>
+    <div data-page-node-id="OYuVfBr44RQnnRTpREmyih" class="hero-visual" aria-hidden="true">
+      <svg data-page-node-id="OIImI7AVUHMRvF0syzKlKH" class="nn" viewBox="0 0 480 480" fill="none">
+        <g data-page-node-id="d6g6ybpE4NCRR6JhkP9nOT" stroke="rgba(106,165,240,.22)" stroke-width="1">
+          <line data-page-node-id="yNfCxMHw37kv25kL4WEUzb" x1="100" y1="150" x2="240" y2="150"></line>
+          <line data-page-node-id="b6XIW4GgNfH4AENA90CYG3" x1="100" y1="150" x2="240" y2="240"></line>
+          <line data-page-node-id="52WWPH0bsalmBFawiio9R9" x1="100" y1="150" x2="240" y2="330"></line>
+          <line data-page-node-id="fbhxueCsoeEHAetFUTjgdz" x1="100" y1="240" x2="240" y2="150"></line>
+          <line data-page-node-id="wLq2aNcQyetwRk8NARiZKb" x1="100" y1="240" x2="240" y2="240"></line>
+          <line data-page-node-id="3Y93NbBboyXrECJCn6BO7t" x1="100" y1="240" x2="240" y2="330"></line>
+          <line data-page-node-id="WvOnddmeDKZFOKBjZ2EyYr" x1="100" y1="330" x2="240" y2="150"></line>
+          <line data-page-node-id="h5OuumHUH1mSBz1Jtz76js" x1="100" y1="330" x2="240" y2="240"></line>
+          <line data-page-node-id="tpEqjywoQ3BSm4CmXK7svQ" x1="100" y1="330" x2="240" y2="330"></line>
+          <line data-page-node-id="tJK2dApxKHMDxRGULFxcfg" x1="240" y1="150" x2="380" y2="195"></line>
+          <line data-page-node-id="E4uZCP5c8aMG9o5nHHmCIS" x1="240" y1="150" x2="380" y2="285"></line>
+          <line data-page-node-id="MdZKJWBalaKB8s34UfmE1j" x1="240" y1="240" x2="380" y2="195"></line>
+          <line data-page-node-id="sS8lUb00TbZKnkuU90iqew" x1="240" y1="240" x2="380" y2="285"></line>
+          <line data-page-node-id="TfAqErKDelSuOC6rPNQ4tC" x1="240" y1="330" x2="380" y2="195"></line>
+          <line data-page-node-id="t32Pjc585gyTiVJuBA4mdL" x1="240" y1="330" x2="380" y2="285"></line>
+        </g>
+        <circle data-page-node-id="hF8qdgv0eiL8SDMBndveyf" class="nn-glow" cx="240" cy="240" r="44" fill="rgba(79,195,176,.16)"></circle>
+        <circle data-page-node-id="la9X3V6zHvKuXlQ9Acn8rR" class="nn-node" cx="100" cy="150" r="7" fill="#4a86e0"></circle>
+        <circle data-page-node-id="iBHiWEZdIrjlzoLaRfFysA" class="nn-node" cx="100" cy="240" r="7" fill="#4a86e0"></circle>
+        <circle data-page-node-id="JKSj9PZCLCejMIVxRG1frd" class="nn-node" cx="100" cy="330" r="7" fill="#4a86e0"></circle>
+        <circle data-page-node-id="KEtDjxr64ZKPymDkDqFpmt" class="nn-node" cx="240" cy="150" r="7" fill="#4a86e0"></circle>
+        <circle data-page-node-id="JkhYmL4rfYvAamdBRG5Rgd" class="nn-node" cx="240" cy="330" r="7" fill="#4a86e0"></circle>
+        <circle data-page-node-id="JkTK7M5kQ8C1EoTSyuj0vH" class="nn-core" cx="240" cy="240" r="11" fill="#4fc3b0"></circle>
+        <circle data-page-node-id="O4UPjPpYpwQDCHblBnluSm" class="nn-node" cx="380" cy="195" r="8" fill="#4fc3b0"></circle>
+        <circle data-page-node-id="SvlTEGBKOhDmAcDueSB8It" class="nn-node" cx="380" cy="285" r="8" fill="#4fc3b0"></circle>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 关于我们 ============ -->
+<section data-page-node-id="E0EEexEzOAQSJ6mDA9wqm4" class="section" id="about">
+  <div data-page-node-id="zanXcq1KC6EEsGszdVSsh4" class="container">
+    <div data-page-node-id="fap5Ul5WdmxwcmoHW8RRxs" class="sec-head reveal">
+      <span data-page-node-id="RXFv047B5kKCBBRPAsR3DC" class="sec-kicker">ABOUT US</span>
+      <h2 data-page-node-id="Os9jk6pqu2pIFX6wI1DCS3">关于我们</h2>
+      <p data-page-node-id="3dyDY91IvByCY8GxtXHxjp">把企业级工程经验，用在 AI 落地上。</p>
+    </div>
+    <div data-page-node-id="6Yl3rrgzzcDFsAoYcdrrd6" class="about-grid">
+      <div data-page-node-id="GcsBZFq63NJU9ldqX8u8Kt" class="about-text reveal">
+        <p data-page-node-id="xyaBVEZYZUz8WkxqowM3Dy">博荣达智能科技（大连）有限公司坐落于大连市高新区，是一家专注人工智能应用的科技企业。我们相信：<b data-page-node-id="bxoMBsZNvRAaxTRHNSc5uU">AI 的价值不在于「会用工具」，而在于「真正落到业务里产生结果」</b>。</p>
+        <p data-page-node-id="f5EYSOMu1pHc6q7YLkQM8m">因此，我们不贩卖焦虑，也不兜售概念。我们做的只有三件事：把 AI 讲明白、帮企业找准切入点、把智能体真正做出来并跑起来。</p>
+        <ul data-page-node-id="SScHk6LZspFwytyH2LN6u2" class="about-points">
+          <li data-page-node-id="7j9wDBWqJHnrg9epncsvnI">AI 通识教育培训 —— 让管理层与员工真正理解 AI、会用它</li>
+          <li data-page-node-id="gyH1l97RY4NOH1bC88ECHA">企业 AI 赋能咨询 —— 诊断流程，找到最值得 AI 化的场景</li>
+          <li data-page-node-id="pafqKY5Aht7Rc9adutMsBQ">企业智能体落地 —— 交付能运行、可量化效果的智能体</li>
+        </ul>
+      </div>
+      <div data-page-node-id="2cF0FdOCAZRnMW3BCI8b4j" class="founder-card reveal tilt">
+        <div data-page-node-id="SADMDx66EBDf8dtdRZ6mJN" class="founder-head">
+          <div data-page-node-id="y0YkhUVhmlIIr0oyGBPXit" class="founder-avatar" aria-hidden="true">
+            <svg data-page-node-id="0KTClaf01IDDnITAha7oOn" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle data-page-node-id="NSJOrnMrH8OmBa1SaFDnyt" cx="12" cy="8" r="4"></circle><path data-page-node-id="Nq31GS511zowPwbQTAMkWh" d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"></path>
+            </svg>
+          </div>
+          <div data-page-node-id="zo5kZGHUCxgQTodGVrExwi">
+            <div data-page-node-id="GaSWMDkT2yfBNdoTubx93L" class="founder-role">创始人 ／ 首席架构师</div>
+            <div data-page-node-id="zw7QXP13aJGsKSDH3U9wG3" class="founder-desc">985 高校毕业 · 20 年软件架构开发与管理</div>
+          </div>
+        </div>
+        <p data-page-node-id="w1C41MI7kBGAJwqViffFgn" class="founder-bio">创始人在大连深耕软件行业 20 年，先后服务于国内及国际大厂，历经程序员、架构师、项目经理等多个角色，熟悉信息化与智能化建设的完整流程。正是这份「从写代码到管交付」的一线经验，让我们对 AI 落地的每一处坑都有实感——这也是我们与只讲概念的机构最大的区别。</p>
+        <div data-page-node-id="9FvGEZGoAapQ1vEN3KnN7l" class="founder-tags">
+          <span data-page-node-id="PopglvSUxFjO9BfdKQHKXU">架构与开发</span><span data-page-node-id="xc70YbJ2HTQ9L5wo439cRk">项目管理</span><span data-page-node-id="Rd0VFUQppDJyubkKStp2Ot">信息化全流程</span><span data-page-node-id="d4TY1GXZxW0YUFYURye5vp">智能化落地</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 讲师资质 ============ -->
+<section data-page-node-id="yin0daW9EAPu2xKZbPt9xz" class="section" id="credentials">
+  <div data-page-node-id="mtwxWuAAxAt1WgzCpFM2U9" class="container">
+    <div data-page-node-id="a8WrenIzBh5lIujnzFnAca" class="sec-head reveal">
+      <span data-page-node-id="OZIPIAQA0CW5pwR8lYSdW1" class="sec-kicker">CREDENTIALS</span>
+      <h2 data-page-node-id="284fj4uHQnFCtHAHtTEP7h">讲师资质</h2>
+      <p data-page-node-id="Cvlm2xPqgJw9ghVvG44FdB">持续学习，才能把 AI 讲明白、落到实处。</p>
+    </div>
+    <p data-page-node-id="hZoRtQLC0Ow9QoR49V7fJf" class="cert-intro reveal">讲师持有 <b data-page-node-id="MExAgRn4pKggBkartEHjs5">The Open Group OpenCA 认证架构师</b>（解决方案架构方向）——TOGAF® 企业架构标准的制定机构颁授，以真实项目经验与同行评审为核心、不设笔试的国际认证，全球 60+ 国家、180+ 家企业认可，被 SAP 等视为架构师的权威能力基准；同时具备 NVIDIA 官方多模态智能体能力认证（Certificate of Competency，由 NVIDIA 副总裁签发）与腾讯云 WorkBuddy 效率智能体 OPC 从业者（Practitioner）认证，覆盖多模态智能体构建与企业效率智能体落地。</p>
+    <div data-page-node-id="qrhPg1Eqf7nqTXnSJRAheN" class="cert-grid">
+
+      <figure data-page-node-id="vP986J3AQReRyYt23QP5sG" class="case-img cert-card tilt reveal" data-full="assets/images/cert-nvidia-agent.jpg?v=20261123">
+        <img data-page-node-id="zOIP2UldQFhcfYvyOExHGG" src="assets/images/cert-nvidia-agent.jpg?v=20261123" alt="NVIDIA 多模态智能体能力认证证书" loading="lazy">
+        <figcaption data-page-node-id="pBWKjSz9ETczjsoJLDtYEO">
+          <strong data-page-node-id="SpUtPzvk9skB4jcLNyYK6d">NVIDIA 多模态智能体能力认证</strong>
+          <span data-page-node-id="oOSDWmuNJ7zZteIoJvETjV">发行单位：英伟达（NVIDIA）</span>
+          <em data-page-node-id="EUK7EA1n4FDFX5srqzW0ky">官方能力认证 · 副总裁签发 · 多模态 × 智能体 × AI 应用开发</em>
+        </figcaption>
+      </figure>
+
+      <figure data-page-node-id="YP7TIg4IO1WoH1gQu5x5df" class="case-img cert-card tilt reveal" data-full="assets/images/cert-tencent-workbuddy.jpg?v=20261123">
+        <img data-page-node-id="GhvP4YIrFTwUh1gElF3BWL" src="assets/images/cert-tencent-workbuddy.jpg?v=20261123" alt="腾讯云 WorkBuddy 效率智能体 OPC 从业者认证证书" loading="lazy">
+        <figcaption data-page-node-id="6wPtVl3z43nC7DfLXjpBqq">
+          <strong data-page-node-id="48g3BDklqibCfW7fNwMGld">腾讯 WorkBuddy 效率智能体 OPC 从业者认证</strong>
+          <span data-page-node-id="PnhIxWh75zKAJzmJrOJZDO">发行单位：腾讯（腾讯云 &amp; WorkBuddy）</span>
+          <em data-page-node-id="oUqx6gEYunrfx0XSBVgO11">企业智能体实践 · OPC 效率场景 · 腾讯FDE
+</em>
+        </figcaption>
+      </figure>
+
+      <figure data-page-node-id="YDdPGaBK64B7WZscDK9grk" class="case-img cert-card tilt reveal" data-full="assets/images/cert-opengroup-architect.png?v=20261123">
+        <img data-page-node-id="apFxnix7RZFe93vN1Bc7Jt" src="assets/images/cert-opengroup-architect.png?v=20261123" alt="The Open Group 认证架构师（解决方案架构）证书" loading="lazy">
+        <figcaption data-page-node-id="VnC0txrEjB0ioL0r5iLXFX">
+          <strong data-page-node-id="L0Ip0P38rCFLbrs7Ufzd9Z">OpenCA 认证架构师 · 解决方案架构</strong>
+          <span data-page-node-id="eCMFH80eqEfQAxdiQooCCb">发行单位：The Open Group</span>
+          <em data-page-node-id="RSC4vWC2gcVG8wwcSEztNw">经验评审制 · 无考试 · 全球 60+ 国家认可</em>
+        </figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 产品中心 ============ -->
+<section data-page-node-id="U6GD2YJUHFM6QffSZDM8zF" class="section section-alt" id="products">
+  <div data-page-node-id="eg0VlCoVQJgjAeVdEUXuew" class="container">
+    <div data-page-node-id="sFDRFmwOzFqHMO29pjfGZC" class="sec-head reveal">
+      <span data-page-node-id="eMNox1r8kDliD2iUcBjnOS" class="sec-kicker">PRODUCTS</span>
+      <h2 data-page-node-id="RNEnUrJStFf5zqyZk4x9rS">产品中心</h2>
+      <p data-page-node-id="Uhcgjm8zKcWA9h7DuBwgC8">三大业务板块，覆盖企业「理解 AI → 找准场景 → 落地见效」的完整路径。</p>
+    </div>
+    <div data-page-node-id="51eBF1Gfiiejd85jgEtXR8" class="product-grid">
+      <div data-page-node-id="4axl0z4DtvyHr17WKUnLm1" class="product reveal tilt">
+        <div data-page-node-id="Ua30h62j3ZTv1FN8VGLOXG" class="product-ico" aria-hidden="true"><svg data-page-node-id="oo7w39W3ZdiJDURq6ECcp9" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path data-page-node-id="dHH662g3jnT3hSalOupBkN" d="M12 3 2 8l10 5 10-5-10-5Z"></path><path data-page-node-id="LGmboxi9h1UGT1vpamuFre" d="M2 12l10 5 10-5"></path><path data-page-node-id="gpe7dbX8BN3H3DGXJTyys5" d="M2 16l10 5 10-5"></path></svg></div>
+        <h3 data-page-node-id="dACdcdkChzJrk4qciIiFY0">AI 通识培训 · 管理层版</h3>
+        <p data-page-node-id="D4PhFcJFRlygJiYzGp9sJg">面向企业管理者与创业者，讲清 AI 到底是什么、能做什么、投入如何判断，帮你建立不踩坑的判断力。</p>
+        <div data-page-node-id="wpCoJXL8vKgWKD1YaAHr5Z" class="product-meta"><span data-page-node-id="Cds0obbdbHTc862KCDfejK">适用：企业决策层</span><span data-page-node-id="FXjYEHBkdRl0XeuqgLOU27">形式：讲座 / 工作坊</span></div>
+      </div>
+      <div data-page-node-id="SMDDCoohqOHVbJ5EIU2nAn" class="product reveal tilt">
+        <div data-page-node-id="rP2XY6YLm9d2VYfR0bZho9" class="product-ico" aria-hidden="true"><svg data-page-node-id="iVw4mkV3KoDu3cyvaWkz3H" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle data-page-node-id="8itug9KURUE03rbTUkcdOG" cx="12" cy="12" r="9"></circle><path data-page-node-id="oGgXEh0yTSlQyme9v6rZ2J" d="M9 12l2 2 4-4"></path></svg></div>
+        <h3 data-page-node-id="adAXSnJn9E9QwonBJyINFA">AI 通识培训 · 员工版</h3>
+        <p data-page-node-id="brJYIF4eFzSFxSrx2T8TYT">面向全体员工，把 AI 用进日常办公：写作、表格、数据分析、客户沟通，让每个岗位都提效。</p>
+        <div data-page-node-id="DZ1V72iCeMyFLOFIv56D4r" class="product-meta"><span data-page-node-id="FROXBiHONgFOhacaWChQzF">适用：全员 / 骨干</span><span data-page-node-id="wevXvI8F2W4nI22DakhXpJ">形式：内训 + 实操</span></div>
+      </div>
+      <div data-page-node-id="GnQ0WQL19hOzAu95VBQg5C" class="product reveal tilt">
+        <div data-page-node-id="jCYI00u3aUZEXWwvDPYJ1F" class="product-ico" aria-hidden="true"><svg data-page-node-id="VdyPg648XaLZI2l30UFWml" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle data-page-node-id="76dZX0cpl21JfMAX2xdDyE" cx="11" cy="11" r="7"></circle><path data-page-node-id="wFfxtLnfChCi9ypaxOoHL3" d="m20 20-3.5-3.5"></path></svg></div>
+        <h3 data-page-node-id="K90iowbkGd0w0ObuyppKH3">企业 AI 赋能诊断咨询</h3>
+        <p data-page-node-id="1Fu0wDCAAQjV4QLSpozcHc">入企调研业务流程，找出最值得 AI 化的 1–2 个场景，给出 ROI 测算与分步落地路线图。</p>
+        <div data-page-node-id="Dd5Wsjaoq8HOPQEkE5SdRP" class="product-meta"><span data-page-node-id="N38vpMM3scDkPkY1K8PmZn">适用：有提效诉求的企业</span><span data-page-node-id="uEQkuMGhKgFnS15MBLdSlF">形式：诊断 + 报告</span></div>
+      </div>
+      <div data-page-node-id="AV4sZBAe8LafJd6Ej13LW7" class="product reveal tilt">
+        <div data-page-node-id="4tfNRdh38UPsmTQcDvzNpt" class="product-ico" aria-hidden="true"><svg data-page-node-id="QwBCuGVILqvwbbVHsuyGiP" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect data-page-node-id="GbLDgyNoEmoXtJ8YHTPkJi" x="4" y="4" width="16" height="16" rx="3"></rect><path data-page-node-id="ujEdS0NGBPhEpIMnSZdeXX" d="M9 9h6M9 13h6M9 17h3"></path></svg></div>
+        <h3 data-page-node-id="Wmo4a3sZ1rCh1E67xRWxJm">企业智能体定制落地</h3>
+        <p data-page-node-id="Y35QuLABFMD8RFOER4VSM7">针对具体场景交付能真正运行的智能体：智能客服、知识库问答、报表分析、流程自动化。</p>
+        <div data-page-node-id="ybANaoRuwDplQFjFTZI16P" class="product-meta"><span data-page-node-id="P79jrSpDMM02cGZzYTnwRl">适用：希望落地的企业</span><span data-page-node-id="XqG1KvqTBp7pG8QHHzrZXE">形式：定制开发 + 交付</span></div>
+      </div>
+      <div data-page-node-id="Vhvb0PYOaXJYdjL8yvskhZ" class="product reveal tilt">
+        <div data-page-node-id="ilXTXCP4Y1UhIqJVMeiDlr" class="product-ico" aria-hidden="true"><svg data-page-node-id="lSJuZwCEGwvCfG2SCucA7y" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path data-page-node-id="Yv1Ue1PvrrVhu5VzzTVtVO" d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div>
+        <h3 data-page-node-id="QHQnYLtidTQlzyeYY46HOB">数据看板 ／ CRM</h3>
+        <p data-page-node-id="YEYE2KlXygGpBntHc1Pbaq">打通销售、订单、客户数据，一屏掌握经营全貌，让管理层用数据做决策。</p>
+        <div data-page-node-id="GF4kx6zPSljpRdk45dXIqJ" class="product-meta"><span data-page-node-id="XAuHRBgWARQonJkrxJ7QY9">适用：销售 / 经营管理</span><span data-page-node-id="PzKxVaxRblY7MUEAHW2VKt">形式：看板 + 驾驶舱</span></div>
+      </div>
+      <div data-page-node-id="3hVtD95Ow6L3SeFtKwGdtO" class="product reveal tilt">
+        <div data-page-node-id="c55Vf9kbVK9AcBUonDmWvR" class="product-ico" aria-hidden="true"><svg data-page-node-id="QNiFH09sm5gisQltpK26GJ" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path data-page-node-id="B5hzzDuZ4a1Rs63vbAv5wD" d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"></path><path data-page-node-id="xmGwhu6MgbDc1JTEddrKww" d="M14 3v6h6M9 15l2 2 4-4"></path></svg></div>
+        <h3 data-page-node-id="WzDxVgkXgWPMPax1t9t1Bp">AI 工作坊 · 陪跑</h3>
+        <p data-page-node-id="X0872P5L0pLRdOOhHxrQzk">带着团队边学边做，把一个真实业务场景真正做出来，实现「学完即有产出」。</p>
+        <div data-page-node-id="UunyTL3hdbobKr7hv3kCdD" class="product-meta"><span data-page-node-id="PKS1wEM5GtxSVeD3YaRDqb">适用：想快速见效的团队</span><span data-page-node-id="LY6Tm7TeHtVadAsJONj73R">形式：工作坊 + 陪跑</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 案例展示 ============ -->
+<section data-page-node-id="gqnFWF3cz3KiC9QGowStQE" class="section" id="cases">
+  <div data-page-node-id="ZsewUqQpjnbmA2WMwJkVnZ" class="container">
+    <div data-page-node-id="QhqC83Ot7UG8fsKnp79r1u" class="sec-head reveal">
+      <span data-page-node-id="90pqMSu2tR55hcfGkWt4e0" class="sec-kicker">CASES</span>
+      <h2 data-page-node-id="4A4QKlz21zTUPh90WE90ZR">案例展示</h2>
+      <p data-page-node-id="ypGeXcFBmMRH0Jw3B4ZFJq">看得见的落地，才值得相信。</p>
+    </div>
+
+    <div data-page-node-id="vuDAMdE2xx88EF5DHzuzZx" class="case reveal">
+      <div data-page-node-id="2Nj7flEIAmGQjwmFKj0dXe" class="case-text">
+        <span data-page-node-id="sq0wA8WjzPNdxOhkuJSidU" class="case-tag">企业内训</span>
+        <h3 data-page-node-id="Be0iyOEE7GEZ8p6KLGzxld">企业 AI 通识内训</h3>
+        <div data-page-node-id="t58E3zTSqiqYFRJwHoPOcm" class="case-block">
+          <b data-page-node-id="BqKwAloW9gp8D3jYFyT9jw">背景</b>
+          <p data-page-node-id="Ewlry60c0xM5TsOEU6FItk">某企业希望管理层与业务骨干系统理解 AI，破除对人工智能的焦虑与误区，明确「AI 到底能为我的业务做什么」。</p>
+        </div>
+        <div data-page-node-id="KxK4CoIi0mpJVrIAz5g8wB" class="case-block">
+          <b data-page-node-id="27ecUItMpheCl8CSZLxFO0">方案</b>
+          <p data-page-node-id="aUtm8HKlZ4PP3SXvgjMKmb">定制内训课程：从 AI 底层原理、能力边界讲到行业趋势，再落到可落地的业务场景与工具实操，兼顾认知与动手。</p>
+        </div>
+        <div data-page-node-id="BWam5f2uOsbaDV0ZNKQLaF" class="case-block">
+          <b data-page-node-id="EI9kf9TU0WVpi5bGjxfyI0">成效</b>
+          <p data-page-node-id="dhG0tLkHFOQ33HFZJyMpeF">参训人员建立起清晰的 AI 认知框架，明确了本部门下阶段最值得尝试的 AI 落地方向。</p>
+        </div>
+      </div>
+      <div data-page-node-id="GOKdnkWAzXskfc11F9h15E" class="case-gallery">
+        <figure data-page-node-id="TjHIbgVTUM9iRNwGtUyW85" class="case-img tilt" data-full="assets/images/case-training-1.jpg">
+          <img data-page-node-id="xV908IE8kEzn8VhrCxWAKz" src="assets/images/case-training-1.jpg" alt="企业 AI 通识内训 · 专题讲座" loading="lazy">
+          <figcaption data-page-node-id="dc3oBFbAbdN2EZEqm79DXZ">专题讲座现场</figcaption>
+        </figure>
+        <figure data-page-node-id="rPGZB5r4s1koEGeGZZluw3" class="case-img tilt" data-full="assets/images/case-training-2.jpg">
+          <img data-page-node-id="DlJjklKEA5HWA25BFSOtn6" src="assets/images/case-training-2.jpg" alt="企业 AI 通识内训 · 交流现场" loading="lazy">
+          <figcaption data-page-node-id="03cmErZRfv18Cn5ftxQJYE">培训交流现场</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div data-page-node-id="VhvnEqEBGyjG2eBZhp1F0B" class="case case-reverse reveal">
+      <div data-page-node-id="MHKdL6B7PBWIjSM4A4Z030" class="case-text">
+        <span data-page-node-id="JVLKp1gTjWridUZbGiveUv" class="case-tag">数据看板</span>
+        <h3 data-page-node-id="M0aOAj04H7JwIHRJUZM5Cj">家电销售企业 CRM 数据看板</h3>
+        <div data-page-node-id="TugjC64HSHF6l3fnQKyL4T" class="case-block">
+          <b data-page-node-id="JqPtlvIRRON2FE5eLvtB44">背景</b>
+          <p data-page-node-id="8tVOEBws5u3Swk9yWBxkBx">某家电销售企业销售数据分散在多个环节，管理层难以一屏掌握经营全貌，决策缺乏实时数据支撑。</p>
+        </div>
+        <div data-page-node-id="HVa2e5kEvnOfjokpqDX8sz" class="case-block">
+          <b data-page-node-id="g8Ff2foaTaFTgtDR8qUSys">方案</b>
+          <p data-page-node-id="7NQ1wMaAiNFwJnvHARGQBX">梳理销售、订单、客户数据链路，搭建 CRM 数据看板与经营驾驶舱，将合同、销售额、客户、转化等关键指标可视化。</p>
+        </div>
+        <div data-page-node-id="jqa5lLvFYKbA3lzdKwp2Ex" class="case-block">
+          <b data-page-node-id="gJIuv1xPm22pS58KdT9wo4">成效</b>
+          <p data-page-node-id="XFc8uHv6hjSQoAB2CFKnlP">管理层一屏掌握经营状况，关键指标实时可查，经营复盘与决策效率显著提升。</p>
+        </div>
+        <p data-page-node-id="EcGE0bPNmOaHCJG9m1rwsw" class="case-note">* 案例截图中的客户名称与金额已做脱敏处理。</p>
+      </div>
+      <div data-page-node-id="EK5BjG5XzhqeBbOB1Ej43u" class="case-gallery">
+        <figure data-page-node-id="8XdXyO97Gq8NDHOrT9AOWV" class="case-img tilt" data-full="assets/images/case-crm-1.jpg">
+          <img data-page-node-id="o8aQASGFJfxZNKSCNrkkqC" src="assets/images/case-crm-1.jpg" alt="CRM 数据看板 · 销售经营总览（已脱敏）" loading="lazy">
+          <figcaption data-page-node-id="emqwegn0On81pZONnCwbhu">销售经营总览看板</figcaption>
+        </figure>
+        <figure data-page-node-id="v3w59EG2T2n5jzCdkXhGhH" class="case-img tilt" data-full="assets/images/case-crm-2.jpg">
+          <img data-page-node-id="5TsGma5WqCEvOt4sQTZ3B0" src="assets/images/case-crm-2.jpg" alt="CRM 管理驾驶舱（已脱敏）" loading="lazy">
+          <figcaption data-page-node-id="Ut4lWBvMOiTnqrkyIiDMza">经营管理驾驶舱</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div data-page-node-id="H9pskPajRXsEUox1P6cj65" class="case reveal">
+      <div data-page-node-id="NVuv2qAdQ9RAaSvmNbfovp" class="case-text">
+        <span data-page-node-id="SoBpAVveg9YOeowH6nYXoL" class="case-tag">智能客服</span>
+        <h3 data-page-node-id="Bku6QoIbsPlmk7DC90Hk7N">教育学习平台 RAG 智能客服</h3>
+        <div data-page-node-id="Mb3veWnr7ZJLDCK97UqqwQ" class="case-block">
+          <b data-page-node-id="h1MSvvvq0LRoYXKZGPoWeN">背景</b>
+          <p data-page-node-id="mDPD2QoSKf6te4tq9zEWuS">某教育学习平台长期面对大量重复咨询——课程内容、购买流程、退款政策、售后问题等，人工客服压力大，夜间与高峰期响应不及时。</p>
+        </div>
+        <div data-page-node-id="6rF4i2FfrdCCBn1sO4ESrB" class="case-block">
+          <b data-page-node-id="bKKXJAfp8lHhq6s9oyYCVV">方案</b>
+          <p data-page-node-id="ueElpTFV42kDqdcTAtn7jk">搭建 RAG 知识库：将课程资料、购买/退款政策、FAQ 等文档向量化入库，接入大模型做智能问答。用户提问时，系统先检索知识库，再由大模型「基于检索结果」生成回答，让每一次答复都有据可依。</p>
+        </div>
+        <div data-page-node-id="CHfmX3sspf5aXZRG9cIoNY" class="case-block">
+          <b data-page-node-id="U9EF09BJLXtRMtqQ9hseCU">成效</b>
+          <p data-page-node-id="CI20RDN7m2bhclHBHSTyje">7×24 小时自动应答，退款政策、课程咨询等高频问题秒回；回答有知识库依据、避免大模型「编造」；人工客服工作量显著下降，可专注处理复杂问题。</p>
+        </div>
+        <p data-page-node-id="kmhneK8koL6sCmiuT0SzMT" class="case-note">* 案例中的客户名称与截图信息已做脱敏处理。</p>
+      </div>
+      <div data-page-node-id="ZGda3YQGtiiZ77VZ42w9F2" class="case-gallery rag">
+        <figure data-page-node-id="3ccXqqCN2K2G7apa2xzOZP" class="case-img tilt" data-full="assets/images/case-rag-1.jpg">
+          <img data-page-node-id="rhQwOHU9Tq0K9qp3hASvvi" src="assets/images/case-rag-1.jpg" alt="RAG 智能客服 · 手机版对话（已脱敏）" loading="lazy">
+          <figcaption data-page-node-id="hLnx1SvNPUlF7pZ70cf2Pi">手机版本</figcaption>
+        </figure>
+        <figure data-page-node-id="mWqYYRPK20c6nXixyJppED" class="case-img tilt" data-full="assets/images/case-rag-2.png">
+          <img data-page-node-id="opNgRacLLZ2tobdR6YgIPF" src="assets/images/case-rag-2.png" alt="RAG 智能客服 · 浏览器版对话（已脱敏）" loading="lazy">
+          <figcaption data-page-node-id="UjIJy1dUSHD9tvpmX6XbCG">浏览器版本</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 服务流程 ============ -->
+<section data-page-node-id="OD44J91LxNwWK8msatEgjC" class="section section-alt" id="process">
+  <div data-page-node-id="vE7A1eFoT8lTAwwEGyJYgg" class="container">
+    <div data-page-node-id="o9DpZoGfBAkFm7xN3Qfsbh" class="sec-head reveal">
+      <span data-page-node-id="y5Zd4wvqGzcCtGoVTz8Ts8" class="sec-kicker">PROCESS</span>
+      <h2 data-page-node-id="lEiSFIm4GRxRfDWIL8iKEG">服务流程</h2>
+      <p data-page-node-id="JtI4cTUHUeMUSfBsQLj91j">四步走，从「想清楚」到「做出结果」。</p>
+    </div>
+    <div data-page-node-id="pQ0AqZ1yDkw6SkRF0VbS8t" class="process-grid">
+      <div data-page-node-id="2duu7Pd1bVp4WyPaqVTLuC" class="process-step reveal">
+        <div data-page-node-id="8jQsHqSUJ4ICm31VUTiW3t" class="process-num">01</div>
+        <h3 data-page-node-id="sWh1ZvfEyvNE0fAgTEyS5e">需求沟通</h3>
+        <p data-page-node-id="3p7E3QZ1U41gQeNYhQSHKE">梳理业务痛点，明确目标与边界，判断 AI 化的可行性。</p>
+      </div>
+      <div data-page-node-id="P0TW2uyADDEHyDgdjjwPzD" class="process-step reveal">
+        <div data-page-node-id="X2aOBiDYYe5FU6J5G2gFD1" class="process-num">02</div>
+        <h3 data-page-node-id="DoPmWBPvu11AuZvNtgSc5I">诊断评估</h3>
+        <p data-page-node-id="o4qS50AcOnc1lWncNjqdI7">入企调研流程，锁定最值得 AI 化的场景，给出 ROI 测算与路线图。</p>
+      </div>
+      <div data-page-node-id="RA432mtN7enXtG2yGkhRhi" class="process-step reveal">
+        <div data-page-node-id="hxYaFQHd0MDWUAGzjw9QRL" class="process-num">03</div>
+        <h3 data-page-node-id="HSJynIEskxF3V8nKw63Bec">落地实施</h3>
+        <p data-page-node-id="0amTXh6oPiHG7prw7iWHr1">定制开发 / 内训 / 陪跑，交付可真正运行、可量化的成果。</p>
+      </div>
+      <div data-page-node-id="qJJKBYrzjpCEjTGRsIkudZ" class="process-step reveal">
+        <div data-page-node-id="Yx96ajHLVB2ROyJ78NvAqa" class="process-num">04</div>
+        <h3 data-page-node-id="cu9JeyafUK3oOUcZntcPu5">效果验证</h3>
+        <p data-page-node-id="PDxGG5AeJ2k6RDmAkJZoLu">量化效果、复盘迭代，持续优化，让 AI 真正变成生产力。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 新闻资讯 ============ -->
+<section data-page-node-id="nnaALNkL94HraYTZ8Drgvs" class="section" id="news">
+  <div data-page-node-id="97LOYXw8VJqhNLGQKCNNXl" class="container">
+    <div data-page-node-id="lgD5mLWd8ANgKMIMscK95u" class="sec-head reveal">
+      <span data-page-node-id="lg6SZx3okpBauzCKg4uSN6" class="sec-kicker">NEWS</span>
+      <h2 data-page-node-id="EWuaQTXQl6ChEMn5T4bLca">新闻资讯</h2>
+      <p data-page-node-id="xZBArVYLuHunM80F5QwHAH">公司动态与行业观察。</p>
+    </div>
+    <div data-page-node-id="BNOEFC6gDV5elpx4N2T8DU" class="news-list">
+      <details data-page-node-id="FjSiRBrCHUIGAzdpynsdbf" class="news-item reveal" open="">
+        <summary data-page-node-id="Yz1qPVrBfw3ABnFNvZEyIG">
+          <span data-page-node-id="cfrV2bl4HMe9IMeAwcc7Oi" class="news-date">2026-09</span>
+          <span data-page-node-id="8qkj9DD3LVTKuOm0OMrMjn" class="news-title">博荣达智能科技正式成立，聚焦企业 AI 落地</span>
+          <span data-page-node-id="QtkPnK8Uit7Ky1niFm2Hwt" class="news-arrow" aria-hidden="true"></span>
+        </summary>
+        <p data-page-node-id="wTICaEXHkGNSC0obHGlWmD">博荣达智能科技（大连）有限公司在大连高新区正式成立。公司聚焦 AI 通识教育培训、企业 AI 赋能咨询与企业智能体落地三大方向，致力于帮助中小企业把人工智能真正用到业务里、产生可量化的价值。欢迎各界朋友前来洽谈合作。</p>
+      </details>
+      <details data-page-node-id="vUaA38fxRr1ICzFDEsjsjs" class="news-item reveal">
+        <summary data-page-node-id="ZUv0AoVJPzCuQiultgAWCy">
+          <span data-page-node-id="eWxWwp2oN2JJFfGMrP2OjU" class="news-date">2026-09</span>
+          <span data-page-node-id="6M8qkmhquYitWel5FFEFI6" class="news-title">企业 AI 通识内训顺利举办</span>
+          <span data-page-node-id="jFJF9Y1gkPlPCxB9le80Dp" class="news-arrow" aria-hidden="true"></span>
+        </summary>
+        <p data-page-node-id="DTyOfh6BmsNGpEcm9rUYyg">近期，博荣达智能科技为合作企业开展了一场 AI 通识内训，围绕 AI 能力边界、行业趋势与业务落地路径展开讲解与实操交流，现场反响热烈，参训人员对「AI 能为业务做什么」有了更清晰的认识。</p>
+      </details>
+      <details data-page-node-id="qSzR1XvKTXA9rtkFuDngmg" class="news-item reveal">
+        <summary data-page-node-id="nZUxgZfu60BM39efW1CjK9">
+          <span data-page-node-id="ph9WtdU7kZQXfwvlqpXDOA" class="news-date">2026-09</span>
+          <span data-page-node-id="Cm7IkPwXVPTs7dnaMBXwHp" class="news-title">行业观察：2026 企业 AI 落地的三个关键转变</span>
+          <span data-page-node-id="zoJZuMBkxJRVf3O7zWjYmc" class="news-arrow" aria-hidden="true"></span>
+        </summary>
+        <p data-page-node-id="3ymmjClgHEFs8wj95AhgF3">从「会不会用 AI」转向「AI 用得好不好」；从「单个工具」转向「业务流程级智能体」；从「拍脑袋上马」转向「先验证再投入」。落地能力、而不是概念，正在成为企业 AI 化的分水岭。</p>
+      </details>
+      <details data-page-node-id="n0Anm5V7IEGD31VvRHsvxw" class="news-item reveal">
+        <summary data-page-node-id="cFk11y7ZSv1NqVE6sUogGA">
+          <span data-page-node-id="XRrfcyOwwYOVjzVSvJtPSQ" class="news-date">2026-09</span>
+          <span data-page-node-id="CaShJaYnzfXevEDZAeqgo8" class="news-title">企业智能体落地服务上线</span>
+          <span data-page-node-id="xkGen63mPomMbYYh02nHAT" class="news-arrow" aria-hidden="true"></span>
+        </summary>
+        <p data-page-node-id="JcTEyCGoISJxMWQSC9j5Cp">公司正式推出企业智能体定制落地服务：针对智能客服、知识库问答、报表分析、流程自动化等具体场景，交付可运行、可量化效果的智能体，帮助企业把 AI 从演示变成生产力。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 常见问题 ============ -->
+<section data-page-node-id="74LwbtV2HTD4W0PpUSnHnK" class="section section-alt" id="faq">
+  <div data-page-node-id="W22G8t45wJ6ioDFTu1AVIk" class="container">
+    <div data-page-node-id="RZOxdEzAvcuEAFfLKOYErj" class="sec-head reveal">
+      <span data-page-node-id="oX3k52ZKtZK41oXfhqOIP2" class="sec-kicker">FAQ</span>
+      <h2 data-page-node-id="AjEHcHyqgQIJHcxUjjUnmd">常见问题</h2>
+      <p data-page-node-id="L11sQ4bJIRlnfdConJlEhr">您关心的，这里都有答案。</p>
+    </div>
+    <div data-page-node-id="JYrBT4FPKAgTNPJEA11jR1" class="news-list">
+      <details data-page-node-id="3EMgfAq3T5aROmESQMc17F" class="news-item reveal">
+        <summary data-page-node-id="HOexbT5IqIjyHrAW1ZvsrZ">
+          <span data-page-node-id="1zDE7qppAHnBJ2tHFOsn9V" class="news-title">你们主要服务哪些企业？</span>
+          <span data-page-node-id="bjNRID8AUSBbYYGqxDuTkX" class="news-arrow" aria-hidden="true"></span>
+        </summary>
+        <p data-page-node-id="I4tF71HyuOG7jLVp0Qqj5j">有明确提效诉求的中小企业，尤其是想用 AI 但不知道从哪下手、怎么做落地的团队。</p>
+      </details>
+      <details data-page-node-id="N4BnAvEnF9U1cSygWRlHhT" class="news-item reveal">
+        <summary data-page-node-id="pNoJKzINCHwb5CoxE4rS0f">
+          <span data-page-node-id="QCqGtV2KRtbbe3awfpLXRX" class="news-title">怎么收费？</span>
+          <span data-page-node-id="adCFBoHriB2CPNN7SEZi1J" class="news-arrow" aria-hidden="true"></span>
+        </summary>
+        <p data-page-node-id="Tgf4xb8ICgz1VwD8X1lppq">按服务类型与范围评估：培训、诊断咨询、定制开发分别报价，先诊断后报价，没有隐性收费。</p>
+      </details>
+      <details data-page-node-id="e1S5yIcP7tXKzg3bd18iHL" class="news-item reveal">
+        <summary data-page-node-id="koSrqhkY37vPxd5jyfnJ6A">
+          <span data-page-node-id="vEMA6iZBol0QWvn7pPUQ8K" class="news-title">多久能看到效果？</span>
+          <span data-page-node-id="TjiBAdkLFPrSfVJi38fTWH" class="news-arrow" aria-hidden="true"></span>
+        </summary>
+        <p data-page-node-id="qjpFhAyuHEzrkRJFHuwCtv">培训通常 1–2 周见效；定制智能体视场景复杂度，一般 2–4 周交付可用版本。</p>
+      </details>
+      <details data-page-node-id="rhXAXfRnHFu9pqIb2OdHZM" class="news-item reveal">
+        <summary data-page-node-id="2ifMvKWWVfltjuMBlVTDfL">
+          <span data-page-node-id="AdEEGMdGl4jk5675eSYEms" class="news-title">我们不懂技术，能合作吗？</span>
+          <span data-page-node-id="9dTKl3xOzZ6i5EpKOxyUew" class="news-arrow" aria-hidden="true"></span>
+        </summary>
+        <p data-page-node-id="GUA14y9Vp3JxXzbng0Yxt4">能。我们的服务就是从「讲明白」到「做出来」全程陪跑，您不需要懂技术。</p>
+      </details>
+      <details data-page-node-id="BgjBc0sG8L1i4TM4MrmTau" class="news-item reveal">
+        <summary data-page-node-id="PC2f9xc2JpnGshoK7Y2GKM">
+          <span data-page-node-id="2saxYuBImx3ctlnAt8MhJR" class="news-title">可以先诊断 / 试用吗？</span>
+          <span data-page-node-id="Mnz2akcZFaFoM4HBMwZ2Ky" class="news-arrow" aria-hidden="true"></span>
+        </summary>
+        <p data-page-node-id="Txaj3xmRwFPZJwPgZZJtXN">可以，欢迎先做一次免费初步沟通，判断哪些场景值得 AI 化。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 联系我们 ============ -->
+<section data-page-node-id="0EAEbL5svX7dMBqdz3fZWW" class="section" id="contact">
+  <div data-page-node-id="BsGjjDwAh93DG1rLIDEiY9" class="container">
+    <div data-page-node-id="xQzFBMpeyyxjjVllYNZPk6" class="sec-head reveal">
+      <span data-page-node-id="p5jCcEkU4D7cR0ViU6bzx0" class="sec-kicker">CONTACT</span>
+      <h2 data-page-node-id="OyeAbBdQhGoxBy0YmTgIAg">联系我们</h2>
+      <p data-page-node-id="FHds4ADlxkECl5ezU5higN">欢迎您来找我们洽谈合作。</p>
+    </div>
+    <div data-page-node-id="rCIk48joGKlMnTQ2TwLkKW" class="contact-grid">
+      <div data-page-node-id="FwAH3zXBAvjfaBE4NSPzmw" class="contact-cards reveal">
+        <div data-page-node-id="dF3Ip5sZhipVWpYWAFwtem" class="contact-card tilt">
+          <div data-page-node-id="7irf8oG9TscbH35GKVehT1" class="contact-ico" aria-hidden="true"><svg data-page-node-id="bxNpUmebaNSNhbFLHJjtrT" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path data-page-node-id="ndTyX5FPVuY1J7RV6QoU7s" d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"></path><circle data-page-node-id="dsGGfYJW0UGOpCDw4uYM3k" cx="12" cy="10" r="2.5"></circle></svg></div>
+          <div data-page-node-id="2pGDAWU2BGmF8JVZdmpmOg"><b data-page-node-id="E39XEl8s5yjqZzlaZY7OZ4">公司地址</b><p data-page-node-id="bBFW5sCGLU3yEWdqFuryJN">辽宁省大连市高新区火炬路 1 号</p></div>
+        </div>
+        <div data-page-node-id="EwJtOqwBJ3zBHgfH8COYIr" class="contact-card tilt">
+          <div data-page-node-id="UIeJmrqF0qoVOsm0kpDF4E" class="contact-ico" aria-hidden="true"><svg data-page-node-id="DdZOWAS27iH3I0uc1ot3Rm" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect data-page-node-id="YihvRj0nXpBmbiyDaGnfzv" x="3" y="5" width="18" height="14" rx="3"></rect><path data-page-node-id="s8pUaY8lUjoYGZDeLym6aI" d="m4 7 8 6 8-6"></path></svg></div>
+          <div data-page-node-id="21jmgZvN7LP5NOSrF3kUeS"><b data-page-node-id="YQq8Mpl8iSMcpn2RaWJwIN">企业微信</b><p data-page-node-id="cZtMG0Ew2SlNk9xAjqLQkL" id="wxText">33057049</p></div>
+        </div>
+        <div data-page-node-id="IZMk5vuA49O76rxGBy5MGq" class="contact-card tilt">
+          <div data-page-node-id="QJn7JDeb37ythoA52Ww4VB" class="contact-ico" aria-hidden="true"><svg data-page-node-id="3gZuBYqN7cfWZNxjkyBN3z" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path data-page-node-id="wvsvmw7TSDSN1JITEWg7DD" d="M12 8v4l3 3"></path><circle data-page-node-id="lIOjgbyPCCf5WmubAO0UDx" cx="12" cy="12" r="9"></circle></svg></div>
+          <div data-page-node-id="lrraIVzi7UNVjAi3JSEndD"><b data-page-node-id="5flEQ5c8RgwcvShFxq2hjB">服务范围</b><p data-page-node-id="4baUFU1SvXp7Cry5rNcYkP">AI 培训 · AI 咨询 · 智能体落地 · 数据看板</p></div>
+        </div>
+      </div>
+      <div data-page-node-id="0c0up40h9Xnlzsh3CzxLmX" class="contact-cta reveal">
+        <h3 data-page-node-id="FIUFUF076m56xpqaVg84fa">现在就开始您的 AI 落地之路</h3>
+        <p data-page-node-id="nf45S5o48GYnK5j1yl0ENO">无论是想先做一次 AI 通识培训，还是想直接谈一个具体的落地场景，我们都欢迎。</p>
+        <div data-page-node-id="WYKqs7nrhawJcbDtx4XDHn" class="contact-btns">
+          <button data-page-node-id="iZBUUto8PXNA6BiEyspwsA" class="btn btn-primary" id="copyWx">复制企业微信</button>
+          <a data-page-node-id="nAjc2be0F3AfZctBHyG55U" class="btn btn-ghost" href="#products">先了解产品</a>
+        </div>
+        <p data-page-node-id="j2SWo7kQyQRuAtwMD5BTEH" class="contact-hint" id="copyHint"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 页脚 ============ -->
+<footer data-page-node-id="VNCEdqYxZbpdRqAytUEFTK" class="footer">
+  <div data-page-node-id="Kt82xnrJJ8ujcobti5u2iA" class="container footer-inner">
+    <div data-page-node-id="oHq8ok5njD8BSXCsNZCqoG">
+      <div data-page-node-id="j62hkqHIZ5mf4Mh4HfxzSZ" class="brand footer-brand">
+        <span data-page-node-id="9RQX2rCm0FbI3MCrizUhQd" class="brand-mark" aria-hidden="true">
+          <img data-page-node-id="3sn5WMCwQZxAjJw3norDYE" src="assets/images/robot-logo.png" alt="博荣达智能科技Logo" style="width:40px;height:40px;border-radius:11px;object-fit:cover;display:block">
+        </span>
+        <span data-page-node-id="sGB1c1FBLjOQPYGCcOV1nV" class="brand-name">博荣达智能科技</span>
+      </div>
+      <div class="footer-contact">
+        <img src="assets/images/wechat-qr.jpg" alt="企业微信二维码，扫码添加" class="footer-qr">
+        <p>扫码添加企业微信</p>
+      </div>
+    </div>
+    <div data-page-node-id="ex232DZkRMCwg0zimuD3XB" class="footer-links">
+      <a data-page-node-id="1fDqVwbdwRIFEFQshGNGVH" href="#about">关于我们</a>
+      <a data-page-node-id="KUMz0zhDZ4XA8YqaloyLWG" href="#credentials">讲师资质</a>
+      <a data-page-node-id="4tuhjIrQ6nSX0GE0xwYTos" href="#products">产品中心</a>
+      <a data-page-node-id="PrspD9XSp4C8lDiEtfWDkt" href="#cases">案例展示</a>
+      <a data-page-node-id="0jHKAQw75tEyGYTFZ4Azyr" href="#news">新闻资讯</a>
+      <a data-page-node-id="ZNentdNE8wPDVqYYXzYwKV" href="#contact">联系我们</a>
+    </div>
+    <div class="footer-friendlinks">
+      <span class="friend-label">友情链接</span>
+      <a href="https://wb-learning-site.app.workbuddy.host/" target="_blank" rel="noopener noreferrer" title="需注册登录后访问">WorkBuddy 学习站<small>（需注册）</small></a>
+      <a href="https://apex-loop-racing-3d.app.workbuddy.host/?sharecode=32OV2Q7FDT" target="_blank" rel="noopener noreferrer">极速环道3D赛车</a>
+      <a href="https://jlu-guandan.app.workbuddy.host/?sharecode=N7GTB5JUHS" target="_blank" rel="noopener noreferrer">四人掼蛋</a>
+      <a href="https://cloud.tencent.com/edu/learning" target="_blank" rel="noopener noreferrer">腾讯云开发者社区</a>
+      <a href="geo.html?sharecode=COPMYX73IH" target="_blank" rel="noopener noreferrer">GEO 在线体检</a>
+    </div>
+  </div>
+  <div data-page-node-id="Qsfzl0Vq9iJQuMhHhyHb1T" class="footer-bar">
+    <div data-page-node-id="C3qi2cY7QIYgX52NJ9xDxm" class="container">© 2026 博荣达智能科技（大连）有限公司 · 保留所有权利 · 备案号占位</div>
+  </div>
+</footer>
+
+<!-- 图片 lightbox -->
+<div data-page-node-id="8whmYz7TvuVGwx0ykqkZgV" class="lightbox" id="lightbox" aria-hidden="true">
+  <div data-page-node-id="628BV9m2AfMRRlbGLePTTl" class="lightbox-mask" id="lightboxMask"></div>
+  <figure data-page-node-id="1cl8UtVKhVF4WDpwheapNI" class="lightbox-body">
+    <img data-page-node-id="ozGBkfb9ZCf8EUxMXNi44l" id="lightboxImg" src="" alt="预览">
+    <button data-page-node-id="6ALsUQtBiUim3d4TR5CrYP" class="lightbox-close" id="lightboxClose" aria-label="关闭">×</button>
+  </figure>
+</div>
+
+<button data-page-node-id="s2u1uG7wCo6l8n6MJmDb9E" class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script data-page-node-id="jpNB9gmxUsJOeYHe7JzakW" src="assets/js/particles.js"></script>
+<script data-page-node-id="e3b7JZAFhaxYhTFMv9HojM" src="assets/js/main.js"></script>
+
+
+</body></html>

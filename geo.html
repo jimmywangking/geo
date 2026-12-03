@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GEO 就绪度在线体检 · 八维检查清单 | 博荣达智能科技</title>
+<meta name="description" content="博荣达 GEO 就绪度在线体检：输入网址即可自动抓取检测，或上传 HTML 文件，按八个维度逐条检查并给出修改建议，当场出诊断报告。每条规则标注公开依据，上传的文件不上传、不泄露。">
+<link rel="canonical" href="https://borongda-ai.app.workbuddy.host/geo.html">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"Organization","@id":"https://borongda-ai.app.workbuddy.host/#organization","name":"博荣达智能科技（大连）有限公司","alternateName":"博荣达智能科技","url":"https://borongda-ai.app.workbuddy.host/","logo":{"@type":"ImageObject","url":"https://borongda-ai.app.workbuddy.host/assets/images/robot-logo.png"},"address":{"@type":"PostalAddress","addressCountry":"CN","addressRegion":"辽宁省","addressLocality":"大连市","streetAddress":"高新区火炬路 1 号"}},
+    {"@type":"WebSite","@id":"https://borongda-ai.app.workbuddy.host/#website","url":"https://borongda-ai.app.workbuddy.host/","name":"博荣达智能科技","publisher":{"@id":"https://borongda-ai.app.workbuddy.host/#organization"},"inLanguage":"zh-CN"},
+    {"@type":"WebPage","@id":"https://borongda-ai.app.workbuddy.host/geo.html#webpage","url":"https://borongda-ai.app.workbuddy.host/geo.html","name":"GEO 就绪度在线体检","description":"上传网站文件，浏览器本地按八个维度逐条检查的 GEO 就绪度自检工具。","isPartOf":{"@id":"https://borongda-ai.app.workbuddy.host/#website"},"about":{"@id":"https://borongda-ai.app.workbuddy.host/#organization"},"inLanguage":"zh-CN"},
+    {"@type":"BreadcrumbList","@id":"https://borongda-ai.app.workbuddy.host/geo.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://borongda-ai.app.workbuddy.host/"},{"@type":"ListItem","position":2,"name":"GEO 体检","item":"https://borongda-ai.app.workbuddy.host/geo.html"}]},
+    {"@type":"SoftwareApplication","@id":"https://borongda-ai.app.workbuddy.host/geo.html#app","name":"GEO 就绪度在线体检","applicationCategory":"BusinessApplication","operatingSystem":"Web","isAccessibleForFree":true,"provider":{"@id":"https://borongda-ai.app.workbuddy.host/#organization"},"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}},
+    {"@type":"FAQPage","@id":"https://borongda-ai.app.workbuddy.host/geo.html#faq","mainEntity":[
+      {"@type":"Question","name":"我的文件会被上传吗？网址会被发给谁？","acceptedAnswer":{"@type":"Answer","text":"上传的文件只在浏览器本地读取和分析，不会发到任何服务器。输入网址时，由本站服务端接口代为抓取目标页；目标站可以看到来自本服务的访问，但本地上传的文件始终不外传。"}},
+      {"@type":"Question","name":"为什么有些项显示「待核验」？","acceptedAnswer":{"@type":"Answer","text":"HTTP 响应头、重定向链、外链可达性、全渠道名称地址电话一致性、百科收录等必须联网或拿到服务端信息才能验证；未上传 robots.txt / sitemap.xml 等文件时对应规则也无法判定。这些项排除出分母，没测的不算通过。"}},
+      {"@type":"Question","name":"这个分数是 AI 平台给我的真实评分吗？","acceptedAnswer":{"@type":"Answer","text":"不是。这是我们依据公开文档与公开论文自行整理的就绪度自检清单，覆盖八个维度，反映的是网站在机器可读性、结构化程度、证据密度等方面的工程状态。它不是任何搜索引擎的官方标准，也不代表 AI 平台的实际引用结果。"}},
+      {"@type":"Question","name":"为什么不做成固定的多少项标准？","acceptedAnswer":{"@type":"Answer","text":"因为公开资料本身没有给出这样的标准，硬凑一个数字只会让人误以为它是行业规范。八维度框架保持稳定，具体检查点跟着公开文档和实测结论迭代，页面上的条数由规则库自动统计。"}},
+      {"@type":"Question","name":"GEO 和 SEO 有什么区别？","acceptedAnswer":{"@type":"Answer","text":"SEO 优化的是在搜索结果里排得更靠前，GEO 优化的是在 AI 生成的答案里被提及、被引用。一个面向链接列表，一个面向生成式回答；做法从关键词排名转向机器可读性、结构化数据与可信证据，指标也从排名流量转向提及率、引用准确率与答案中的可见度。"}},
+      {"@type":"Question","name":"测完分数低，接下来该做什么？","acceptedAnswer":{"@type":"Answer","text":"先看报告里的优先改进项：通常是补 JSON-LD 与 @graph、修正 canonical、开放 AI 抓取器、补齐 llms.txt 与 sitemap，再往下是给答案加直接结论、补上作者与数据出处。这些都是可控的工程改造，改完用同一套规则复测对照。"}}
+    ]}
+  ]
+}
+</script>
+<link rel="icon" href="assets/images/favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+/* ===== 与首页一致的 header 品牌发光字 ===== */
+.nav .brand .brand-name{color:#eaf4ff!important;text-shadow:0 0 6px rgba(255,255,255,.95),0 0 16px rgba(150,215,255,.8),0 0 30px rgba(90,165,255,.55)!important;}
+.nav .brand .brand-name small{color:#dcecff!important;background:transparent!important;box-shadow:none!important;padding:0!important;text-shadow:0 0 6px rgba(255,255,255,.9),0 0 14px rgba(150,215,255,.75),0 0 24px rgba(90,165,255,.5)!important;}
+.nav .brand .brand-mark{box-shadow:0 0 8px rgba(255,255,255,.9),0 0 18px rgba(150,215,255,.75),0 0 32px rgba(90,165,255,.55)!important;}
+.nav .brand .brand-mark img{filter:drop-shadow(0 0 5px rgba(255,255,255,.9)) drop-shadow(0 0 12px rgba(150,215,255,.8)) drop-shadow(0 0 20px rgba(90,165,255,.6))!important;}
+
+/* ===== 体检工具 ===== */
+.privacy-note{display:flex;gap:12px;align-items:flex-start;max-width:920px;margin:0 auto 26px;padding:14px 18px;border:1px solid rgba(31,184,166,.35);border-radius:12px;background:rgba(31,184,166,.08);color:var(--ink2);font-size:14px;line-height:1.7;}
+.privacy-note b{color:var(--teal-2);}
+.audit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1080px;margin:0 auto;}
+.audit-panel{background:var(--glass);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),var(--shadow);}
+.audit-panel h3{margin:0 0 6px;font-size:18px;color:var(--ink);}
+.audit-panel .panel-sub{margin:0 0 20px;font-size:13px;color:var(--ink3);line-height:1.6;}
+.slot{display:block;margin-bottom:14px;}
+.slot-label{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--ink2);margin-bottom:6px;}
+.slot-label .req{color:#ff9a9a;font-size:12px;}
+.slot-label .ok{color:var(--teal-2);font-size:12px;max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.slot input[type=file]{display:none;}
+.slot .drop{border:1px dashed var(--line);border-radius:10px;padding:12px 14px;text-align:center;color:var(--ink3);font-size:13px;cursor:pointer;transition:.2s;background:rgba(255,255,255,.02);}
+.slot .drop:hover,.slot .drop.drag{border-color:var(--teal);background:rgba(31,184,166,.08);color:var(--ink);}
+.url-row{display:flex;gap:10px;align-items:center;margin:4px 0 18px;}
+.url-row input{flex:1;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.04);color:var(--ink);font-size:13px;outline:none;}
+.url-row input:focus{border-color:var(--teal);}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;}
+.mini-btn{padding:9px 14px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.04);color:var(--ink2);font-size:13px;cursor:pointer;transition:.2s;}
+.mini-btn:hover{border-color:var(--teal);color:var(--ink);}
+.mini-btn.primary{background:linear-gradient(135deg,var(--blue),var(--teal));border:none;color:#fff;font-weight:600;}
+.mini-btn:disabled{opacity:.5;cursor:not-allowed;}
+.err{margin-top:12px;color:#ff9a9a;font-size:13px;min-height:18px;}
+
+.score-box{text-align:center;padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:18px;}
+.score-ring{width:148px;height:148px;border-radius:50%;display:grid;place-items:center;margin:0 auto 10px;background:conic-gradient(var(--teal-2) 0deg,rgba(255,255,255,.08) 0deg);position:relative;transition:background .5s;}
+.score-ring::before{content:"";position:absolute;inset:11px;border-radius:50%;background:#0d2a52;}
+.score-ring .ring-in{position:relative;}
+.score-ring b{font-size:40px;font-weight:800;color:var(--ink);line-height:1;display:block;}
+.score-ring small{font-size:12px;color:var(--ink3);}
+.score-caption{font-size:12px;color:var(--ink3);line-height:1.7;}
+.dim-list{display:flex;flex-direction:column;gap:12px;}
+.dim{display:grid;grid-template-columns:112px 1fr 50px;gap:12px;align-items:center;font-size:14px;color:var(--ink2);}
+.dim .track{height:9px;border-radius:8px;background:rgba(255,255,255,.1);overflow:hidden;}
+.dim .fill{height:100%;border-radius:8px;background:linear-gradient(90deg,var(--blue),var(--teal));transition:width .5s;}
+.dim .fill.na{background:rgba(255,255,255,.2);}
+.dim em{font-style:normal;font-weight:700;color:var(--teal-2);text-align:right;}
+.dim em.na{color:var(--ink3);font-weight:400;font-size:12.5px;}
+.counts{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;}
+.count{padding:6px 11px;border-radius:8px;font-size:13px;border:1px solid var(--line);color:var(--ink2);}
+.count b{font-size:15px;margin-left:4px;}
+.count.pass b{color:var(--teal-2);}.count.partial b{color:#ffcb6b;}.count.fail b{color:#ff8f8f;}.count.na b{color:var(--ink3);}
+.legend{margin-top:14px;font-size:13px;color:var(--ink3);line-height:1.85;}
+
+.result-full{display:none;max-width:1080px;margin:26px auto 0;}
+.result-full.show{display:block;}
+.subhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:26px 0 12px;flex-wrap:wrap;}
+.subhead h3{margin:0;font-size:18px;color:var(--ink);}
+.subhead p{margin:0;font-size:13px;color:var(--ink3);}
+.prio-list{display:flex;flex-direction:column;gap:10px;}
+.prio{display:flex;gap:12px;align-items:flex-start;padding:12px 16px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:14.5px;color:var(--ink2);line-height:1.6;}
+.prio .w{flex:0 0 52px;text-align:center;padding:3px 0;border-radius:6px;background:rgba(255,143,143,.14);color:#ff9a9a;font-weight:700;font-size:13px;}
+.prio .w.p{background:rgba(255,203,107,.14);color:#ffcb6b;}
+.prio .pt{flex:1;min-width:0;}
+.prio .pt .adv{display:block;margin-top:4px;font-size:13px;color:var(--ink3);line-height:1.6;}
+.prio .pw{flex:0 0 auto;color:var(--ink3);font-size:12.5px;white-space:nowrap;padding-top:2px;}
+details.group{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;background:rgba(255,255,255,.02);overflow:hidden;}
+details.group summary{padding:12px 16px;cursor:pointer;color:var(--ink);font-size:14px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px;}
+details.group summary::-webkit-details-marker{display:none;}
+details.group summary .gscore{color:var(--teal-2);font-size:14px;white-space:nowrap;}
+.rule-item{border-top:1px solid var(--line);}
+.rule-item:first-child{border-top:none;}
+.rule-row{display:grid;grid-template-columns:24px 1fr 52px;gap:10px;align-items:center;padding:10px 18px;font-size:15px;color:var(--ink2);line-height:1.5;}
+.rule-row .mark{font-weight:700;text-align:center;}
+.m-pass{color:var(--teal-2);}.m-partial{color:#ffcb6b;}.m-fail{color:#ff8f8f;}.m-na{color:var(--ink3);}
+.rule-row .rw{text-align:right;color:var(--ink3);font-size:13px;}
+.rule-advice{padding:0 18px 11px 52px;font-size:13.5px;line-height:1.7;color:var(--ink3);}
+.rule-advice b{color:#ffcb6b;font-weight:700;}
+.bs-tag{font-size:12px;color:var(--ink3);margin-left:8px;opacity:.85;white-space:nowrap;}
+.na-box{margin-top:18px;padding:16px 20px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.02);font-size:14px;color:var(--ink2);line-height:1.85;}
+.na-box b{color:var(--ink);}
+
+/* ===== 八维说明 ===== */
+.dim8-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(252px,1fr));gap:18px;max-width:1080px;margin:0 auto;}
+.dim8-card{padding:22px 22px 20px;border:1px solid var(--line);border-radius:14px;background:var(--glass);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),var(--shadow);}
+.dim8-card .n{font-size:12px;font-weight:700;color:var(--teal-2);letter-spacing:.1em;}
+.dim8-card h3{margin:6px 0 8px;font-size:16px;color:var(--ink);}
+.dim8-card p{margin:0 0 10px;font-size:13px;line-height:1.75;color:var(--ink2);}
+.dim8-card .bs{font-size:11px;color:var(--ink3);line-height:1.6;}
+
+/* ===== 依据与边界 ===== */
+.basis-note{display:flex;gap:12px;align-items:flex-start;max-width:1080px;margin:0 auto 24px;padding:16px 20px;border:1px solid rgba(255,203,107,.32);border-radius:12px;background:rgba(255,203,107,.07);font-size:14px;line-height:1.78;color:var(--ink2);}
+.basis-note b{color:#ffcb6b;}
+.basis-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;max-width:1080px;margin:0 auto;}
+.basis-item{padding:16px 18px;border:1px solid var(--line);border-radius:11px;background:rgba(255,255,255,.03);}
+.basis-item .tag{display:inline-block;font-size:11px;font-weight:700;color:var(--teal-2);border:1px solid rgba(31,184,166,.35);border-radius:5px;padding:1px 6px;margin-bottom:8px;}
+.basis-item b{display:block;font-size:13px;color:var(--ink);margin-bottom:5px;line-height:1.6;}
+.basis-item p{margin:0 0 6px;font-size:12px;line-height:1.7;color:var(--ink3);}
+.basis-item a{color:var(--teal-2);font-size:11px;word-break:break-all;line-height:1.6;}
+
+/* ===== 合并后的统一表单与双报告 ===== */
+.brand-note{max-width:1080px;margin:0 auto 18px;padding:14px 18px;border:1px solid rgba(255,203,107,.32);border-radius:11px;background:rgba(255,203,107,.06);font-size:13.5px;line-height:1.75;color:var(--ink2);}
+.brand-note b{color:#ffcb6b;}
+.brand-field{margin-bottom:14px;}
+.brand-field label{display:block;font-size:13px;color:var(--ink2);margin-bottom:6px;}
+.brand-field label .req{color:#ff9a9a;font-size:12px;}
+.brand-field input,.brand-field textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.04);color:var(--ink);font-size:13px;outline:none;font-family:inherit;box-sizing:border-box;}
+.brand-field textarea{min-height:88px;resize:vertical;line-height:1.6;}
+.brand-field input:focus,.brand-field textarea:focus{border-color:var(--teal);}
+.brand-field .hint{font-size:11.5px;color:var(--ink3);margin-top:5px;line-height:1.6;}
+.adv-upload{border:1px solid var(--line);border-radius:9px;padding:10px 14px;margin:6px 0 4px;}
+.adv-upload summary{cursor:pointer;color:var(--ink3);font-size:12.5px;list-style:none;}
+.adv-upload summary::-webkit-details-marker{display:none;}
+.adv-upload summary::before{content:"＋ ";color:var(--teal-2);}
+.adv-upload[open] summary::before{content:"－ ";}
+.adv-upload .slot{margin-top:14px;}
+.score-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.score-duo .score-box{border-bottom:none;margin-bottom:0;padding-bottom:6px;}
+.score-duo .score-ring{width:116px;height:116px;}
+.score-duo .score-ring::before{inset:9px;}
+.score-duo .score-ring b{font-size:32px;}
+.score-duo .score-caption{font-size:11.5px;min-height:32px;}
+.score-name{text-align:center;font-size:13px;font-weight:500;color:var(--ink);margin-bottom:8px;}
+.score-name small{display:block;font-size:11px;color:var(--ink3);font-weight:400;margin-top:2px;}
+.duo-dims{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px;border-top:1px solid var(--line);padding-top:14px;}
+.duo-dims .dim{grid-template-columns:88px 1fr 36px;font-size:12px;gap:7px;}
+.report-split{display:grid;grid-template-columns:1fr 1fr;gap:26px;}
+.report-col{min-width:0;}
+.report-col h3{margin:0 0 4px;font-size:17px;color:var(--ink);}
+.report-col .col-sub{font-size:12px;color:var(--ink3);margin:0 0 12px;line-height:1.6;}
+@media(max-width:900px){.score-duo,.duo-dims,.report-split{grid-template-columns:1fr;}}
+.manual-box{margin-top:24px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02);}
+.manual-box h4{margin:0 0 8px;font-size:15px;color:var(--ink);}
+.manual-box .m-desc{margin:0 0 14px;font-size:13px;color:var(--ink3);line-height:1.7;}
+.manual-q{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink2);line-height:1.6;}
+.manual-q .n{flex:0 0 24px;height:24px;border-radius:6px;background:rgba(31,184,166,.14);color:var(--teal-2);display:grid;place-items:center;font-size:12px;font-weight:700;}
+.manual-q .platforms{margin-top:4px;font-size:12px;color:var(--ink3);}
+.ev-list{display:flex;flex-direction:column;gap:8px;margin-top:10px;}
+.ev-item{padding:10px 14px;border:1px solid var(--line);border-radius:9px;font-size:13px;color:var(--ink2);line-height:1.6;word-break:break-all;}
+.ev-item .badge{display:inline-block;padding:1px 7px;border-radius:5px;font-size:11px;font-weight:700;margin-right:8px;}
+.ev-item .badge.good{background:rgba(31,184,166,.16);color:var(--teal-2);}
+.ev-item .badge.bad{background:rgba(255,143,143,.14);color:#ff9a9a;}
+
+/* ===== 页脚组件（与首页一致；三列等宽由 style.css 统一控制） ===== */
+.footer-friendlinks{display:flex;flex-direction:column;gap:13px;font-size:14px;line-height:1.5;}
+.footer-friendlinks .friend-label{color:#fff;font-weight:700;font-size:14px;margin-bottom:2px;}
+.footer-friendlinks a{color:rgba(255,255,255,.7);transition:color .2s;}
+.footer-friendlinks a:hover{color:#fff;}
+.footer-friendlinks a small{font-size:11px;color:rgba(255,255,255,.38);margin-left:4px;}
+.footer-contact{display:flex;flex-direction:column;gap:8px;margin-top:4px;font-size:13px;color:rgba(255,255,255,.7);}
+.footer-qr{display:block;width:116px;height:116px;object-fit:contain;background:#fff;padding:6px;border-radius:8px;}
+
+@media(max-width:900px){.audit-grid{grid-template-columns:1fr;}}
+@media(max-width:768px){.dim{grid-template-columns:96px 1fr 42px;font-size:13px;gap:8px;}.rule-row{font-size:14px;padding:9px 12px;}.rule-advice{padding:0 12px 10px 46px;}}
+@media(max-width:480px){.footer-qr{width:100px;height:100px;}}
+</style>
+</head>
+<body>
+
+<!-- ============ 全局背景层 ============ -->
+<div class="bg-layer" aria-hidden="true">
+  <div class="bg-orb bg-orb-a"></div>
+  <div class="bg-orb bg-orb-b"></div>
+  <canvas id="particles"></canvas>
+</div>
+
+<!-- ============ 导航 ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/images/robot-logo.png" alt="博荣达智能科技Logo" style="width:40px;height:40px;border-radius:11px;object-fit:cover;display:block"></span>
+      <span class="brand-name" style="color:#00B0F0;font-weight:700;text-align:center">博荣达智能科技<small style="font-size:16px;font-weight:700;text-align:center;color:#00B0F0;font-style:normal;text-decoration-line:none">Borongda AI</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">首页</a>
+      <a href="index.html#about">关于我们</a>
+      <a href="index.html#products">产品中心</a>
+      <a href="index.html#cases">案例展示</a>
+      <a href="geo.html" class="active">GEO 体检</a>
+      <a href="#contact">联系我们</a>
+      <a href="#contact" class="btn btn-nav">洽谈合作</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="菜单"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ============ 首屏 ============ -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-inner hero-split">
+    <div class="hero-copy">
+      <div class="hero-badge">GEO · 在线体检工具</div>
+      <h1>你的网站，AI <span class="hl">读得懂吗</span></h1>
+      <p class="hero-sub">输入网址一键抓取，或上传网站文件，<br>按八个维度逐条排查，当场拿到诊断报告与修改建议。</p>
+      <div class="hero-tags"><span>八维检查</span><span><span data-rc>85</span> 个检查点</span><span>依据可查</span><span>本地解析</span></div>
+      <div class="hero-cta">
+        <a href="#tool" class="btn btn-primary">开始体检</a>
+        <a href="#capability" class="btn btn-ghost">八个维度 →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>8<em>维</em></b><span>评分维度</span></div>
+        <div class="stat"><b><span data-rc>86</span><em>项</em></b><span>检查点</span></div>
+        <div class="stat"><b>URL<em>直读</em></b><span>输入即抓</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg class="nn" viewBox="0 0 480 480" fill="none">
+        <g stroke="rgba(106,165,240,.22)" stroke-width="1">
+          <line x1="100" y1="150" x2="240" y2="150"></line><line x1="100" y1="150" x2="240" y2="240"></line><line x1="100" y1="150" x2="240" y2="330"></line>
+          <line x1="100" y1="240" x2="240" y2="150"></line><line x1="100" y1="240" x2="240" y2="240"></line><line x1="100" y1="240" x2="240" y2="330"></line>
+          <line x1="100" y1="330" x2="240" y2="150"></line><line x1="100" y1="330" x2="240" y2="240"></line><line x1="100" y1="330" x2="240" y2="330"></line>
+          <line x1="240" y1="150" x2="380" y2="195"></line><line x1="240" y1="150" x2="380" y2="285"></line>
+          <line x1="240" y1="240" x2="380" y2="195"></line><line x1="240" y1="240" x2="380" y2="285"></line>
+          <line x1="240" y1="330" x2="380" y2="195"></line><line x1="240" y1="330" x2="380" y2="285"></line>
+        </g>
+        <circle class="nn-glow" cx="240" cy="240" r="44" fill="rgba(79,195,176,.16)"></circle>
+        <circle class="nn-node" cx="100" cy="150" r="7" fill="#4a86e0"></circle>
+        <circle class="nn-node" cx="100" cy="240" r="7" fill="#4a86e0"></circle>
+        <circle class="nn-node" cx="100" cy="330" r="7" fill="#4a86e0"></circle>
+        <circle class="nn-node" cx="240" cy="150" r="7" fill="#4a86e0"></circle>
+        <circle class="nn-node" cx="240" cy="330" r="7" fill="#4a86e0"></circle>
+        <circle class="nn-core" cx="240" cy="240" r="11" fill="#4fc3b0"></circle>
+        <circle class="nn-node" cx="380" cy="195" r="8" fill="#4fc3b0"></circle>
+        <circle class="nn-node" cx="380" cy="285" r="8" fill="#4fc3b0"></circle>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 体检工具 ============ -->
+<section class="section" id="tool">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-kicker">GEO AUDIT</span>
+      <h2>GEO 就绪度在线体检</h2>
+      <p>一次输入，两份报告：<b>网站就绪度</b>看工程做没做到位，<b>品牌实体</b>看机器认不认得出你。每条规则都标注公开依据。</p>
+    </div>
+
+    <div class="privacy-note">
+      <span aria-hidden="true">🔒</span>
+      <div><b>数据怎么处理：</b>输入网址后，工具通过<b>本站服务端接口</b>代为抓取首页及 robots/sitemap/llms/AGENTS.md，并核对你提供的站外证据链接；这些请求经过本平台网关校验。上传的本地文件只在浏览器内读取，<b>不会上传到任何服务器</b>。需要服务端信息才能判定的项标为「待核验」，不计分——不拿猜的当结论。</div>
+    </div>
+
+    <div class="brand-note">
+      <b>边界先讲清：</b>AI 平台实际会不会推荐你，<b>没有公开 API 可查，结果也不可复现</b>。所以品牌这一项只自动测「官网品牌实体信号」和「站外证据链接是否真的提到你」，另给一份人工自检问题清单。<b>两份分数分开算，不合成一个总分</b>——网站分高不代表品牌就一定没问题。
+    </div>
+
+    <div class="audit-grid">
+      <!-- 统一输入面板 -->
+      <div class="audit-panel reveal">
+        <h3>① 填写体检信息</h3>
+        <p class="panel-sub">只填网址也能跑：网站部分全测，品牌部分只测站内实体信号。想让品牌分更准，再补品牌名和证据链接。</p>
+
+        <div class="brand-field">
+          <label for="site-url">网站地址 <span class="req">必填</span></label>
+          <input type="text" id="site-url" placeholder="如 https://example.com/" aria-label="网站地址">
+          <div class="hint">作为实体锚点，两个报告共用这一次输入。</div>
+        </div>
+
+        <div class="brand-field">
+          <label for="b-brand">品牌 / 公司名 <span style="color:var(--ink3)">选填</span></label>
+          <input type="text" id="b-brand" placeholder="留空则从网站标题自动识别" aria-label="品牌名">
+          <div class="hint">同名公司很多，建议明确填写；留空时自动识别可能不准。</div>
+        </div>
+
+        <div class="brand-field">
+          <label for="b-evidence">站外证据链接 <span style="color:var(--ink3)">选填，每行一个，最多 9 个</span></label>
+          <textarea id="b-evidence" placeholder="https://baike.baidu.com/item/…&#10;https://www.36kr.com/p/…&#10;https://www.zhihu.com/org/…&#10;https://客户官网/合作案例" aria-label="站外证据链接"></textarea>
+          <div class="hint">百科、媒体报道、社交主页、客户案例等真实链接。工具会逐个抓取并核对是否提到你的品牌；自家页面不算第三方证据。</div>
+        </div>
+
+        <details class="adv-upload">
+          <summary>抓不到时：手动上传文件（选填）</summary>
+          <label class="slot">
+            <span class="slot-label"><span>首页 HTML</span><span class="ok" id="st-html">未选择</span></span>
+            <span class="drop" data-key="html">点击选择或拖入 .html / .htm</span>
+            <input type="file" id="f-html" accept=".html,.htm,text/html">
+          </label>
+          <label class="slot">
+            <span class="slot-label"><span>robots.txt</span><span class="ok" id="st-robots">未选择</span></span>
+            <span class="drop" data-key="robots">点击选择或拖入 robots.txt</span>
+            <input type="file" id="f-robots" accept=".txt,text/plain">
+          </label>
+          <label class="slot">
+            <span class="slot-label"><span>sitemap.xml</span><span class="ok" id="st-sitemap">未选择</span></span>
+            <span class="drop" data-key="sitemap">点击选择或拖入 sitemap.xml</span>
+            <input type="file" id="f-sitemap" accept=".xml,text/xml,application/xml">
+          </label>
+          <label class="slot">
+            <span class="slot-label"><span>llms.txt</span><span class="ok" id="st-llms">未选择</span></span>
+            <span class="drop" data-key="llms">点击选择或拖入 llms.txt</span>
+            <input type="file" id="f-llms" accept=".txt,text/plain">
+          </label>
+          <label class="slot">
+            <span class="slot-label"><span>llms-full.txt</span><span class="ok" id="st-llmsfull">未选择</span></span>
+            <span class="drop" data-key="llmsFull">点击选择或拖入 llms-full.txt</span>
+            <input type="file" id="f-llmsfull" accept=".txt,text/plain">
+          </label>
+          <label class="slot">
+            <span class="slot-label"><span>AGENTS.md</span><span class="ok" id="st-agents">未选择</span></span>
+            <span class="drop" data-key="agents">点击选择或拖入 AGENTS.md</span>
+            <input type="file" id="f-agents" accept=".md,text/markdown,text/plain">
+          </label>
+        </details>
+
+        <div class="btn-row">
+          <button class="mini-btn primary" id="btn-run">开始体检</button>
+          <button class="mini-btn" id="btn-reset">清空重来</button>
+        </div>
+        <div class="err" id="err" role="alert"></div>
+      </div>
+
+      <!-- 双分数结果面板 -->
+      <div class="audit-panel reveal">
+        <h3>② 体检结果</h3>
+        <p class="panel-sub">两份分数独立计算，不合成一个总分；每份只统计可判定项，待核验项不进分母。</p>
+        <div class="score-duo">
+          <div>
+            <div class="score-name">网站就绪度<small>100 项 · 8 维度</small></div>
+            <div class="score-box" id="score-box" style="display:none">
+              <div class="score-ring" id="score-ring"><div class="ring-in"><b id="score-num">0</b><small>/ 100</small></div></div>
+              <div class="score-caption" id="score-caption">—</div>
+            </div>
+          </div>
+          <div>
+            <div class="score-name">品牌实体<small>21 项 · 2 维度</small></div>
+            <div class="score-box" id="brand-score-box" style="display:none">
+              <div class="score-ring" id="brand-score-ring"><div class="ring-in"><b id="brand-score-num">0</b><small>/ 100</small></div></div>
+              <div class="score-caption" id="brand-score-caption">—</div>
+            </div>
+          </div>
+        </div>
+        <div class="duo-dims">
+          <div class="dim-list" id="dim-list">
+            <div class="dim" style="color:var(--ink3);font-size:12px">等待体检…</div>
+          </div>
+          <div class="dim-list" id="brand-dim-list">
+            <div class="dim" style="color:var(--ink3);font-size:12px">等待体检…</div>
+          </div>
+        </div>
+        <div class="counts" id="counts" style="display:none"></div>
+        <div class="counts" id="brand-counts" style="display:none"></div>
+        <div class="legend" id="legend" style="display:none">
+        <span id="brand-legend" style="display:none"></span>
+          判定口径：<b>通过</b>=规则命中 · <b>部分</b>=启发式项未命中，计半分 · <b>未通过</b>=规则未命中 · <b>待核验</b>=抓取失败或缺少文件，不计分。
+        </div>
+      </div>
+    </div>
+
+    <!-- 两份并列完整报告 -->
+    <div class="result-full" id="result-full">
+      <div class="report-split">
+        <div class="report-col">
+          <h3>网站体检报告</h3>
+          <p class="col-sub">页面工程与机器可读性。</p>
+          <div class="subhead"><h3>优先改进项</h3></div>
+          <div class="prio-list" id="prio-list"></div>
+          <div class="subhead"><h3>检查点明细</h3></div>
+          <div id="groups"></div>
+          <div class="na-box" id="na-box" style="display:none"></div>
+        </div>
+        <div class="report-col">
+          <h3>品牌体检报告</h3>
+          <p class="col-sub">实体信号与第三方证据。</p>
+          <div class="subhead"><h3>优先改进项</h3></div>
+          <div class="prio-list" id="brand-prio-list"></div>
+          <div class="subhead"><h3>检查点明细</h3></div>
+          <div id="brand-groups"></div>
+          <div class="subhead"><h3>证据链接核对</h3></div>
+          <div class="ev-list" id="brand-ev-list"></div>
+          <div class="na-box" id="brand-na-box" style="display:none"></div>
+        </div>
+      </div>
+
+      <div class="manual-box">
+        <h4>人工自检：AI 平台可见性（不计分）</h4>
+        <p class="m-desc">下面这些问题，请分别拿到豆包、DeepSeek、腾讯元宝、Kimi 里问一遍，记录品牌是否被提及、描述是否准确。同一问题不同时间答案可能不同，这是生成式答案的正常现象。</p>
+        <div class="manual-q"><span class="n">1</span><span><b>「有哪些做企业 AI 培训 / 咨询的公司？」</b><span class="platforms">看品牌有没有出现在候选名单里。</span></span></div>
+        <div class="manual-q"><span class="n">2</span><span><b>「这家公司是做什么的？」（换成你的品牌名）</b><span class="platforms">看描述是否准确，有没有把业务说错。</span></span></div>
+        <div class="manual-q"><span class="n">3</span><span><b>「企业 AI 智能体落地找哪家服务商？」</b><span class="platforms">看有没有被当作可推荐的选项。</span></span></div>
+        <div class="manual-q"><span class="n">4</span><span><b>「这家公司的创始人有什么背景？」（换成你的品牌名）</b><span class="platforms">看创始人身份与资历是否能被正确复述。</span></span></div>
+        <div class="manual-q"><span class="n">5</span><span><b>「有哪些适合中小企业的 AI 落地案例？」</b><span class="platforms">看品牌或案例有没有被引用为证据。</span></span></div>
+        <div class="manual-q"><span class="n">6</span><span><b>「这家公司靠谱吗？有什么资质？」（换成你的品牌名）</b><span class="platforms">看引用来源是官网自称，还是第三方证实。</span></span></div>
+      </div>
+
+      <div class="btn-row">
+        <button class="mini-btn" id="btn-copy">复制报告文本</button>
+        <button class="mini-btn" id="btn-top">回到顶部</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 八个维度 ============ -->
+<section class="section section-alt" id="capability">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-kicker">EIGHT DIMENSIONS</span>
+      <h2>体检看的八个维度</h2>
+      <p>从「机器进得来」到「答案引得走」，每一维都对应一组可验证的工程动作。</p>
+    </div>
+    <div class="dim8-grid">
+      <div class="dim8-card reveal"><div class="n">01 / CRAWL</div><h3>抓取与索引</h3><p>robots.txt 是否放行 AI 抓取器、有没有区分训练/检索/用户触发三类 UA，sitemap 是否有效、有无 noindex 自相矛盾。</p><div class="bs">依据：RFC 9309 · sitemaps.org 协议 · 各厂商抓取器文档</div></div>
+      <div class="dim8-card reveal"><div class="n">02 / PROTOCOL</div><h3>协议与指令</h3><p>llms.txt 结构是否合规、有没有 Markdown 孪生版本、AGENTS.md 与内容使用声明是否到位、摘要类指令有没有被误关。</p><div class="bs">依据：llms.txt 规范 v2 · Bing 站长指南</div></div>
+      <div class="dim8-card reveal"><div class="n">03 / STRUCTURE</div><h3>结构化数据</h3><p>JSON-LD 是否存在且可解析、@graph 是否把主体串成图谱、Organization / Article / FAQPage / Person / Service 等实体是否齐全。</p><div class="bs">依据：schema.org 词汇表 · Google 搜索基础要求</div></div>
+      <div class="dim8-card reveal"><div class="n">04 / SEMANTIC</div><h3>语义与抽取</h3><p>唯一 H1、标题层级不跳级、问句式标题、段落首句直给结论、要点用列表和表格承载、段落能否独立成块被摘取。</p><div class="bs">依据：GEO 论文（KDD 2024）· Google 搜索基础要求</div></div>
+      <div class="dim8-card reveal"><div class="n">05 / ENTITY</div><h3>实体与一致</h3><p>品牌名写法是否统一、工商全称与地址电话是否可核验、有没有一句话说清「我们是谁」以及做什么、不做什么。</p><div class="bs">依据：E-E-A-T 评估维度 · schema.org</div></div>
+      <div class="dim8-card reveal"><div class="n">06 / EVIDENCE</div><h3>证据与可信</h3><p>可见作者与资历、权威来源引用、具体数字与统计、专家原话、数据出处、资质证书、备案公示、有无关键词堆砌。</p><div class="bs">依据：GEO 论文实测效果 · E-E-A-T</div></div>
+      <div class="dim8-card reveal"><div class="n">07 / GROUNDING</div><h3>引用就绪</h3><p>是否存在可整段引用的定义句、有没有原创数据和独家结论、结论是否与主体绑定、有没有说明适用边界与前提。</p><div class="bs">依据：GEO 论文 · Bing 生成式检索说明</div></div>
+      <div class="dim8-card reveal"><div class="n">08 / MONITOR</div><h3>监测与复现</h3><p>更新时间是否机器可读、canonical 与真实地址是否一致、站点地图是否持续更新、站长平台验证与订阅源是否接上。</p><div class="bs">依据：sitemaps.org · IndexNow · Google/Bing 站长工具</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 依据与边界 ============ -->
+<section class="section" id="basis">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-kicker">SOURCES &amp; SCOPE</span>
+      <h2>这套规则从哪来、到哪为止</h2>
+      <p>依据全部来自公开文档与同行评议论文，逐条可查；同时把话说清楚——它不是任何平台的标准。</p>
+    </div>
+
+    <div class="basis-note reveal">
+      <span aria-hidden="true">⚠️</span>
+      <div><b>边界先讲清：</b>Google 在其官方文档里明确表示，要让内容出现在 AI 功能中<b>不需要特殊的文件、标记或改写</b>；Bing 的站长指南虽然直接使用了 GEO 这一表述，也强调<b>做好优化不等于一定被引用</b>。所以这套清单是我们基于公开资料自行整理的<b>工程排查表</b>，用来定位「机器读不懂」的具体缺陷，<b>不是任何搜索引擎的官方标准，也不承诺引用结果</b>。</div>
+    </div>
+
+    <div class="basis-list">
+      <div class="basis-item reveal"><span class="tag">G</span><b>Google 搜索中心《AI 功能与你的网站》</b><p>确认无额外准入要求；llms.txt 与特殊结构化标记不是入选条件。用于校准「哪些是真门槛、哪些只是加分」。</p><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener noreferrer">developers.google.com/…/ai-features</a></div>
+      <div class="basis-item reveal"><span class="tag">E</span><b>Google 搜索基础要求（Search Essentials）</b><p>技术性抓取与索引的底线：可访问、可索引、canonical 正确、标题与描述完整。抓取与监测维度的判据。</p><a href="https://developers.google.com/search/docs/essentials" target="_blank" rel="noopener noreferrer">developers.google.com/…/essentials</a></div>
+      <div class="basis-item reveal"><span class="tag">B</span><b>Bing Webmaster Guidelines</b><p>官方指南中直接讨论生成式检索与 GEO；涉及摘要/缓存类 meta 指令、grounding 资格与「不保证被引用」的表述。</p><p style="color:var(--ink3)">来源：Bing Webmaster 官方帮助文档</p></div>
+      <div class="basis-item reveal"><span class="tag">L</span><b>llms.txt 提案规范 v2</b><p>只强制要求一个一级标题，摘要用引用块，条目用分节链接列表；配套 Markdown 孪生声明。协议维度的判据来源。</p><a href="https://llmstxt.org/" target="_blank" rel="noopener noreferrer">llmstxt.org</a></div>
+      <div class="basis-item reveal"><span class="tag">S</span><b>schema.org 结构化数据词汇表</b><p>Organization / WebSite / Article / FAQPage / Person / Service / HowTo / BreadcrumbList 等类型的字段语义，以及 @graph 与 @id 的图谱写法。</p><a href="https://schema.org/" target="_blank" rel="noopener noreferrer">schema.org</a></div>
+      <div class="basis-item reveal"><span class="tag">T</span><b>E-E-A-T 与搜索质量评估指南</b><p>Experience / Expertise / Authoritativeness / Trust 四个维度，其中 Trust 权重最高。用于实体一致性与证据可信维度的判据。</p><p style="color:var(--ink3)">来源：Google 搜索质量评估指南（公开版）</p></div>
+      <div class="basis-item reveal"><span class="tag">K</span><b>GEO 论文：Generative Engine Optimization（KDD 2024）</b><p>同行评议的实证结果：加入引语、统计数字、权威引用可显著提升生成式答案中的可见度，关键词堆砌反而下降。证据与引用维度的权重依据。</p><a href="https://arxiv.org/abs/2311.09735" target="_blank" rel="noopener noreferrer">arxiv.org/abs/2311.09735</a></div>
+      <div class="basis-item reveal"><span class="tag">R</span><b>RFC 9309 · Robots Exclusion Protocol</b><p>robots.txt 的语法、User-Agent 分组与 Allow/Disallow 优先级，判断「是否真的放行」而不只看有没有写。</p><a href="https://www.rfc-editor.org/rfc/rfc9309.html" target="_blank" rel="noopener noreferrer">rfc-editor.org/rfc/rfc9309.html</a></div>
+      <div class="basis-item reveal"><span class="tag">M</span><b>sitemaps.org 站点地图协议</b><p>urlset / sitemapindex 结构、lastmod 语义，以及 image / video 扩展。抓取与监测维度的判据。</p><a href="https://www.sitemaps.org/protocol.html" target="_blank" rel="noopener noreferrer">sitemaps.org/protocol.html</a></div>
+      <div class="basis-item reveal"><span class="tag">C</span><b>主流 AI 抓取器公开文档</b><p>OpenAI、Anthropic、Perplexity、Common Crawl 等各自公布的抓取器名称与用途区分（训练 / 检索索引 / 用户触发的实时访问）。</p><a href="https://platform.openai.com/docs/bots" target="_blank" rel="noopener noreferrer">platform.openai.com/docs/bots</a></div>
+      <div class="basis-item reveal"><span class="tag">I</span><b>IndexNow 与站长平台验证机制</b><p>变更通知通道、google-site-verification / msvalidate.01 等验证 meta，用于监测维度判断「改动能不能被观测到」。</p><a href="https://www.indexnow.org/" target="_blank" rel="noopener noreferrer">indexnow.org</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section-alt" id="faq">
+  <div class="container">
+    <div class="sec-head reveal"><span class="sec-kicker">FAQ</span><h2>关于这个工具</h2><p>先把几个基本问题说清楚。</p></div>
+    <div class="news-list">
+      <details class="news-item reveal" open><summary><span class="news-title">我的文件会被上传吗？网址会被发给谁？</span><span class="news-arrow" aria-hidden="true"></span></summary><p>上传的文件只在你的浏览器本地读取和分析，不会发到任何服务器。输入网址时，由本站服务端接口代为抓取目标页；目标站可以看到来自本服务的访问，但你上传的本地文件始终不外传。</p></details>
+      <details class="news-item reveal"><summary><span class="news-title">为什么有些项显示「待核验」？</span><span class="news-arrow" aria-hidden="true"></span></summary><p>HTTP 响应头、重定向链、外链可达性、全渠道名称地址电话一致性、百科收录等，必须联网或拿到服务端信息才能验证；如果你没上传 robots.txt / sitemap.xml 等文件，对应规则也无法判定。这些项标为「待核验」并排除出分母——没测的绝不算通过。</p></details>
+      <details class="news-item reveal"><summary><span class="news-title">这两个分数是 AI 平台给我的真实评分吗？</span><span class="news-arrow" aria-hidden="true"></span></summary><p>不是。这是我们依据公开文档与公开论文自行整理的「就绪度自检」清单：网站部分八个维度 <span data-rc>86</span> 个检查点，反映机器可读性与工程状态；品牌部分 21 个检查点，反映实体信号与第三方证据。两份分数独立计算，不合成一个总分。它们都不是任何搜索引擎的官方标准，也不代表 AI 平台的实际引用结果——AI 答案本身有不确定性，我们不承诺必然被引用。</p></details>
+      <details class="news-item reveal"><summary><span class="news-title">为什么不做成固定的「多少项」标准？</span><span class="news-arrow" aria-hidden="true"></span></summary><p>因为公开资料本身没有给出这样的标准，硬凑一个数字只会让人误以为它是行业规范。我们的做法是：八维度框架保持稳定，具体检查点跟着公开文档和实测结论迭代；页面上的条数由规则库自动统计，改了就跟着变，不用手改文案。</p></details>
+      <details class="news-item reveal"><summary><span class="news-title">GEO 和 SEO 有什么区别？</span><span class="news-arrow" aria-hidden="true"></span></summary><p>SEO 优化的是「在搜索结果里排得更靠前」，GEO 优化的是「在 AI 生成的答案里被提及、被引用」。一个面向链接列表，一个面向生成式回答；做法从关键词排名转向机器可读性、结构化数据与可信证据，指标也从排名/点击转向提及率、引用准确率与答案中的可见度。</p></details>
+      <details class="news-item reveal"><summary><span class="news-title">测完分数低，接下来该做什么？</span><span class="news-arrow" aria-hidden="true"></span></summary><p>先看报告里的「优先改进项」：通常是补 JSON-LD 与 @graph、修正 canonical、开放 AI 抓取器、补齐 llms.txt 与 sitemap，再往下是给答案加直接结论、补上作者与数据出处。这些都是可控的工程改造，改完用同一套规则复测对照即可。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 联系 ============ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="sec-head reveal"><span class="sec-kicker">CONTACT</span><h2>想让 AI 真正引用你？</h2><p>体检只是起点。诊断、改造、信源建设、复测，我们陪你走完整条链路。</p></div>
+    <div class="contact-grid">
+      <div class="contact-cards reveal">
+        <div class="contact-card tilt"><div class="contact-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></div><div><b>GEO 全流程服务</b><p>就绪度诊断 · 结构化改造 · 信源建设 · 复测对照</p></div></div>
+        <div class="contact-card tilt"><div class="contact-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></div><div><b>公司地址</b><p>辽宁省大连市高新区火炬路 1 号</p></div></div>
+        <div class="contact-card tilt"><div class="contact-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m4 7 8 6 8-6"></path></svg></div><div><b>企业微信</b><p id="wxText">33057049</p></div></div>
+      </div>
+      <div class="contact-cta reveal">
+        <h3>从一次体检开始</h3>
+        <p>先在本地跑一遍，把结果发给我们，再做针对性的结构化改造。</p>
+        <div class="contact-btns"><button class="btn btn-primary" id="copyWx">复制企业微信</button><a class="btn btn-ghost" href="index.html">返回首页</a></div>
+        <p class="contact-hint" id="copyHint"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 页脚 ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <div class="brand footer-brand"><span class="brand-mark" aria-hidden="true"><img src="assets/images/robot-logo.png" alt="博荣达智能科技Logo" style="width:40px;height:40px;border-radius:11px;object-fit:cover;display:block"></span><span class="brand-name">博荣达智能科技</span></div>
+      <div class="footer-contact"><img src="assets/images/wechat-qr.jpg" alt="企业微信二维码，扫码添加" class="footer-qr"><p>扫码添加企业微信</p></div>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">首页</a><a href="index.html#about">关于我们</a><a href="index.html#credentials">讲师资质</a><a href="index.html#products">产品中心</a><a href="index.html#cases">案例展示</a><a href="geo.html">GEO 体检</a><a href="#contact">联系我们</a>
+    </div>
+    <div class="footer-friendlinks">
+      <span class="friend-label">友情链接</span>
+      <a href="https://wb-learning-site.app.workbuddy.host/" target="_blank" rel="noopener noreferrer" title="需注册登录后访问">WorkBuddy 学习站<small>（需注册）</small></a>
+      <a href="https://apex-loop-racing-3d.app.workbuddy.host/?sharecode=32OV2Q7FDT" target="_blank" rel="noopener noreferrer">极速环道 3D</a>
+      <a href="https://jlu-guandan.app.workbuddy.host/?sharecode=N7GTB5JUHS" target="_blank" rel="noopener noreferrer">四人掼蛋</a>
+      <a href="https://cloud.tencent.com/edu/learning" target="_blank" rel="noopener noreferrer">腾讯云开发者社区</a>
+      <a href="index.html?sharecode=COPMYX73IH" target="_blank" rel="noopener noreferrer">博荣达官网</a>
+    </div>
+  </div>
+  <div class="footer-bar"><div class="container">© 2026 博荣达智能科技（大连）有限公司 · 保留所有权利 · 备案号占位</div></div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true"><div class="lightbox-mask" id="lightboxMask"></div><figure class="lightbox-body"><img id="lightboxImg" src="" alt="预览"><button class="lightbox-close" id="lightboxClose" aria-label="关闭">×</button></figure></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script src="assets/js/particles.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+/* =========================================================
+   GEO 就绪度在线体检 · 纯前端八维检查
+   规则依据见页面「这套规则从哪来、到哪为止」；
+   需联网/服务端信息才能判定的项返回 null，标 na 且不计入分母。
+   ========================================================= */
+(function(){
+  'use strict';
+
+  /* ---------- 依据来源 ---------- */
+  var SOURCES = {
+    G:{s:'Google·AI功能'},
+    E:{s:'Google·基础要求'},
+    B:{s:'Bing·站长指南'},
+    L:{s:'llms.txt v2'},
+    S:{s:'schema.org'},
+    T:{s:'E-E-A-T'},
+    K:{s:'GEO论文'},
+    R:{s:'RFC 9309'},
+    M:{s:'Sitemap协议'},
+    C:{s:'抓取器文档'},
+    I:{s:'监测渠道'}
+  };
+
+  /* ---------- 规则库：[id, 权重, 名称, 维度, 依据, 判定函数] ---------- */
+  var RULES = [
+    /* ===== 01 抓取与索引 ===== */
+    ['https',4,'全站强制 HTTPS','crawl','E',function(k){ return k.url ? /^https:\/\//i.test(k.url) : null; }],
+    ['robots_exists',6,'robots.txt 可访问且非空','crawl','R',function(k){ return k.files.robots != null ? k.robots.trim().length>0 : null; }],
+    ['ai_bots_allowed',16,'未屏蔽主流 AI 抓取器','crawl','C',function(k){
+      if (k.files.robots == null) return null;
+      var rb = k.robots.toLowerCase();
+      var names = ['gptbot','oai-searchbot','chatgpt-user','claudebot','claude-searchbot','claude-user','perplexitybot','perplexity-user','google-extended','ccbot','bytespider'];
+      var listed = names.filter(function(b){ return rb.indexOf(b) >= 0; });
+      if (!listed.length) return true;
+      return !listed.some(function(b){
+        var seg = (k.robots.match(new RegExp('user-agent:\\s*'+b+'[\\s\\S]*?(?=user-agent:|$)','i'))||[''])[0];
+        /* 注意：必须锚定行首，否则 Allow 正则会误命中 Disallow 里的子串 */
+        var blockedAll = /^[ \t]*disallow[ \t]*:[ \t]*\/[ \t]*$/im.test(seg);
+        var anyAllow  = /^[ \t]*allow[ \t]*:[ \t]*\S/im.test(seg);
+        return blockedAll && !anyAllow;
+      });
+    }],
+    ['ai_bot_roles',6,'区分训练 / 检索 / 用户触发三类抓取','crawl','C',function(k){
+      if (k.files.robots == null) return null;
+      var rb = k.robots.toLowerCase();
+      var roles = [['gptbot','oai-searchbot','chatgpt-user'],['claudebot','claude-searchbot','claude-user'],['perplexitybot','perplexity-user']];
+      var hit = roles.filter(function(g){ return g.some(function(b){ return rb.indexOf(b) >= 0; }); }).length;
+      return hit >= 2;
+    }],
+    ['cn_bots',4,'中文搜索 / AI 抓取器可达','crawl','C',function(k){ if (k.files.robots == null) return null; return /baiduspider|sogou|bytespider|360spider|yisouspider/i.test(k.robots); }],
+    ['sitemap_decl',4,'robots 中声明 Sitemap 位置','crawl','R',function(k){ if (k.files.robots == null) return null; return /^\s*sitemap\s*:/im.test(k.robots); }],
+    ['sitemap_valid',6,'sitemap.xml 结构有效','crawl','M',function(k){ if (k.files.sitemap == null) return null; return /<(urlset|sitemapindex)/i.test(k.sitemap) && k.smLocs.length > 0; }],
+    ['sitemap_lastmod',3,'站点地图含 lastmod','crawl','M',function(k){ if (k.files.sitemap == null) return null; return /<lastmod>/i.test(k.sitemap); }],
+    ['media_sitemap',4,'图片 / 视频站点地图扩展','crawl','M',function(k){ if (k.files.sitemap == null) return null; return /<image:image|<video:video|<image:loc/i.test(k.sitemap); }],
+    ['noindex_conflict',5,'无 noindex 自相矛盾','crawl','E',function(k){
+      return !/<meta[^>]+name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(k.html)
+          && !/<meta[^>]+content=["'][^"']*noindex["'][^>]*name=["']robots["']/i.test(k.html);
+    }],
+    ['page_weight',3,'首屏 HTML 体积 < 1 MB','crawl','E',function(k){ return byteLen(k.html) < 1048576; }],
+
+    /* ===== 02 协议与指令 ===== */
+    ['llms_txt',12,'llms.txt 存在且含一级标题','protocol','L',function(k){ if (k.files.llms == null) return null; return k.llms.trim().length>0 && /^#\s+\S/m.test(k.llms); }],
+    ['llms_summary',6,'llms.txt 含摘要引用块','protocol','L',function(k){ if (k.files.llms == null) return null; return /^>\s*\S/m.test(k.llms); }],
+    ['llms_sections',5,'llms.txt 分节 + 链接清单','protocol','L',function(k){
+      if (k.files.llms == null) return null;
+      var sec = (k.llms.match(/^##\s+/gm)||[]).length, links = (k.llms.match(/\[[^\]]+\]\([^)]+\)/g)||[]).length;
+      return sec >= 2 && links >= 3;
+    }],
+    ['llms_full',5,'llms-full.txt 全量版','protocol','L',function(k){ if (k.files.llmsFull == null) return null; return k.llmsFull.trim().length > 100; }],
+    ['llms_fresh',3,'llms.txt 标注更新时间','protocol','L',function(k){ if (k.files.llms == null) return null; return /updated|last[.\s]updated|last[.\s]modified|更新|20\d\d[-\/年]/i.test(k.llms); }],
+    ['md_twin',8,'Markdown 孪生版本声明','protocol','L',function(k){
+      return /<link[^>]+rel=["'][^"']*alternate[^"']*["'][^>]*type=["']text\/markdown["']/i.test(k.html)
+          || /<link[^>]+type=["']text\/markdown["'][^>]*rel=["'][^"']*alternate/i.test(k.html)
+          || /<a[^>]+href=["'][^"']+\.md["']/i.test(k.html);
+    }],
+    ['agents_md',4,'AGENTS.md 智能体说明','protocol','L',function(k){ if (k.files.agents == null) return null; return k.agents.trim().length > 20; }],
+    ['content_signal',4,'内容使用声明（Content-Signal）','protocol','L',function(k){ if (k.files.robots == null) return null; return /content-signal/i.test(k.robots); }],
+    ['meta_snippet',5,'未关闭摘要与缓存类指令','protocol','B',function(k){ return !/<meta[^>]+name=["']robots["'][^>]*content=["'][^"']*(nosnippet|nocache|noarchive)/i.test(k.html); }],
+    ['social_meta',3,'页面身份元数据（og / twitter）','protocol','G',function(k){ return /<meta[^>]+property=["']og:(title|description|image)["']/i.test(k.html) || /<meta[^>]+name=["']twitter:(card|title)["']/i.test(k.html); }],
+
+    /* ===== 03 结构化数据 ===== */
+    ['jsonld_present',10,'存在 JSON-LD 结构化数据','structure','S',function(k){ return k.totalBlocks > 0; }],
+    ['jsonld_valid',6,'JSON-LD 全部可解析','structure','S',function(k){ return k.totalBlocks > 0 && k.parseOk === k.totalBlocks; }],
+    ['graph_entity',8,'@graph 实体图谱','structure','S',function(k){ return /@graph/.test(k.ldRaw) && nodeCount(k.blocks) >= 2; }],
+    ['org_ld',6,'Organization 主体声明','structure','S',function(k){ return has(k,'Organization','Corporation','LocalBusiness'); }],
+    ['website_ld',4,'WebSite 站点声明','structure','S',function(k){ return has(k,'WebSite'); }],
+    ['article_ld',6,'文章类实体（Article 系列）','structure','S',function(k){ return has(k,'Article','TechArticle','NewsArticle','BlogPosting','Report'); }],
+    ['faqpage_ld',6,'FAQPage / QAPage 问答实体','structure','S',function(k){ return has(k,'FAQPage','QAPage'); }],
+    ['breadcrumb_ld',3,'BreadcrumbList 层级','structure','S',function(k){ return has(k,'BreadcrumbList'); }],
+    ['person_ld',4,'Person 作者 / 负责人实体','structure','S',function(k){ return has(k,'Person'); }],
+    ['service_ld',5,'Service / Product / 应用 实体','structure','S',function(k){ return has(k,'Service','Product','Offer','Course','SoftwareApplication','WebApplication','EducationalOccupationalProgram'); }],
+    ['sameas_ld',6,'sameAs 外部身份链接','structure','S',function(k){ return /"sameAs"/.test(k.ldRaw); }],
+    ['howto_ld',3,'HowTo / 步骤型实体','structure','S',function(k){ return has(k,'HowTo','HowToStep','HowToSection'); }],
+    ['ld_id_ref',5,'@id 稳定标识与互相引用','structure','S',function(k){ return (k.ldRaw.match(/"@id"/g)||[]).length >= 2; }],
+
+    /* ===== 04 语义与抽取 ===== */
+    ['h1_single',5,'全页唯一 H1','semantic','G',function(k){ return (k.html.match(/<h1[\s>]/gi)||[]).length === 1; }],
+    ['heading_order',4,'标题层级不跳级','semantic','G',function(k){ return headingOk(k.html); }],
+    ['q_headings',4,'标题采用问句形态','semantic','K',function(k){ return qHeadCount(k.heads) >= 2; }],
+    ['direct_answer',5,'段落首句直给结论','semantic','K',function(k){
+      return /<p[^>]*>[^<]{0,60}(是指|指的是|是一种|本质|核心是|即)/.test(k.html) || /class=["'][^"']*(capsule|answer|tldr|takeaway)[^"']*["']/i.test(k.html);
+    }],
+    ['list_table',4,'要点用列表 / 表格承载','semantic','K',function(k){ return (k.html.match(/<li[\s>]/gi)||[]).length >= 5 || (k.html.match(/<table[\s>]/gi)||[]).length >= 1; }],
+    ['faq_block',5,'页面含 FAQ 区块','semantic','S',function(k){ return /faq|常见问题|问答|q&a/i.test(k.html); }],
+    ['faq_hub',5,'FAQ 有独立入口 / 专题','semantic','S',function(k){ return (k.html.match(/faq|常见问题/gi)||[]).length >= 2 || /href=["'][^"']*faq/i.test(k.html); }],
+    ['compare_content',4,'有对比 / 差异型内容','semantic','K',function(k){ return /对比|比较|区别|差异|comparison|vs\./i.test(k.html); }],
+    ['chunk_selfcontained',4,'段落可独立成块（少跨段指代）','semantic','K',function(k){ return k.paras.filter(function(p){ return p.length >= 60 && p.length <= 600; }).length >= 3; }],
+    ['table_semantic',3,'表格含 th / caption','semantic','G',function(k){ return /<th[\s>]/i.test(k.html) || /<caption[\s>]/i.test(k.html); }],
+    ['img_alt',4,'图片 alt 覆盖率 ≥ 80%','semantic','G',function(k){
+      if (!k.imgs.length) return false;
+      var ok = k.imgs.filter(function(i){ return /alt=["'][^"']+["']/i.test(i); }).length;
+      return ok / k.imgs.length >= 0.8;
+    }],
+    ['content_depth',4,'正文有效字数 ≥ 500','semantic','K',function(k){ return k.plain.length >= 500; }],
+
+    /* ===== 05 实体与一致 ===== */
+    ['brand_name',6,'品牌名在标题 / 正文 / 图片 alt 一致出现','entity','T',function(k){
+      if (!k.title || !k.brand || k.brand.length < 2) return false;
+      var inBody = k.plain.split(k.brand).length - 1 >= 2;
+      var inAlt  = (k.html.match(/<img\b[^>]*alt=["']([^"']*)["']/gi)||[]).some(function(a){ return a.indexOf(k.brand) >= 0; });
+      var inH1   = (k.html.match(/<h1[^>]*>[\s\S]*?<\/h1>/i)||[''])[0].indexOf(k.brand) >= 0;
+      return inBody && (inAlt || inH1);
+    }],
+    ['org_full_name',5,'出现公司工商全称','entity','T',function(k){ return /有限公司|股份有限公司|集团|Inc\.|Ltd\.?|LLC/.test(k.html); }],
+    ['contact_visible',5,'电话 / 邮箱等直接联系方式','entity','T',function(k){ return /tel:|mailto:|电话|手机|微信|邮箱/.test(k.html); }],
+    ['address_visible',4,'可核验的物理地址','entity','T',function(k){ return /(省|市|区|县)[^<>{}\n]{0,20}(路|街|道|号)/.test(k.text) || /PostalAddress/.test(k.ldRaw); }],
+    ['sameas_visible',5,'页面可见的外部身份链接','entity','S',function(k){ return /github\.com|linkedin\.com|zhihu\.com|weibo\.com|mp\.weixin\.qq\.com|qcc\.com|tianyancha\.com|crunchbase/i.test(k.html); }],
+    ['owner_page',4,'作者 / 负责人有可点击身份页','entity','T',function(k){ return /作者|创始人|负责人|讲师|顾问|团队介绍/.test(k.text); }],
+    ['brand_definition',5,'一句话说清「我们是谁」','entity','K',function(k){ return /是一家|专注于|致力于|主营|提供[^。]{0,30}服务/.test(k.text); }],
+    ['biz_boundary',3,'说清做什么 / 不做什么','entity','K',function(k){ return /适用|不适用|适合|面向[^。]{0,20}(企业|团队|个人)|边界|前提/.test(k.text); }],
+    ['nap_consistent',4,'全渠道名称地址电话一致','entity','T',function(k){ return null; }],
+    ['kg_presence',4,'被百科 / 知识库收录','entity','T',function(k){ return null; }],
+
+    /* ===== 06 证据与可信 ===== */
+    ['author_visible',5,'可见作者与资历','evidence','T',function(k){ return /作者|撰写|本文由|出品|编辑/.test(k.text) || /<meta[^>]+name=["']author["']/i.test(k.html); }],
+    ['author_link',4,'内容与作者实体绑定','evidence','S',function(k){ return /"author"\s*:/.test(k.ldRaw) || /rel=["']author["']/i.test(k.html); }],
+    ['cite_sources',7,'引用权威外部来源','evidence','K',function(k){ return k.ext.length >= 2; }],
+    ['stat_specific',7,'使用具体数字与统计','evidence','K',function(k){ return k.plain.length > 0 && (k.text.match(/\d/g)||[]).length / k.plain.length >= 0.005; }],
+    ['expert_quote',6,'含专家原话 / 引用块','evidence','K',function(k){ return /<blockquote/i.test(k.html) || /[「“"][^」”"]{12,}[」”"]/.test(k.html); }],
+    ['provenance',5,'数据标注出处','evidence','T',function(k){ return /数据来自|来源[：:]|资料来源|出处|source:|根据[^。]{0,20}(报告|统计|研究)/i.test(k.text); }],
+    ['dated_freshness',4,'发布 / 更新日期明示','evidence','G',function(k){ return /dateModified|datePublished|最后更新|更新于|发布时间/i.test(k.html); }],
+    ['credentials',5,'资质 / 认证 / 证书公开展示','evidence','T',function(k){ return /认证|资质|证书|执照|certif/i.test(k.text); }],
+    ['third_party',4,'第三方背书 / 客户实证','evidence','T',function(k){ return /客户|案例|合作|奖项|入选|报告/.test(k.text); }],
+    ['filing_cn',6,'ICP / 公安备案公示','evidence','E',function(k){ return /beian\.miit\.gov\.cn|ICP\s*备|公安备案|公网安备/i.test(k.html); }],
+    ['no_kw_stuff',4,'无明显关键词堆砌','evidence','K',function(k){ return bigramRatio(k.plain) < 0.03; }],
+    ['named_contact',4,'有具名对接人','evidence','T',function(k){ return /(经理|总监|顾问|工程师|老师|先生|女士)[^<>{}\n]{0,6}(微信|电话|联系)/.test(k.text) || /联系人/.test(k.text); }],
+
+    /* ===== 07 引用就绪 ===== */
+    ['citable_def',6,'存在可整段引用的定义句','grounding','K',function(k){ return /[^。！？\n]{4,30}(是指|指的是|是一种|定义为)[^。！？\n]{10,}/.test(k.text); }],
+    ['unique_data',6,'原创数据 / 独家结论','grounding','K',function(k){ return /自研|实测|调研|我们统计|独家|首发|沉淀|服务过\s*\d+/i.test(k.text); }],
+    ['number_claim',5,'结论带数字支撑','grounding','K',function(k){ return /\d+(\.\d+)?\s*(%|倍|万|亿|个|家|小时|天|年|人)/.test(k.text); }],
+    ['entity_bound',5,'结论与主体明确绑定','grounding','K',function(k){
+      if (!k.brand) return false;
+      return new RegExp(k.brand.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'[^。！？\\n]{0,24}(是|专注|提供|致力于|帮助)').test(k.text);
+    }],
+    ['scope_limit',4,'说明适用边界与前提','grounding','T',function(k){ return /不适用|前提是|仅适用于|需要注意|局限性|例外/.test(k.text); }],
+    ['compare_ready',4,'可直接被取用的对比结论','grounding','K',function(k){ return /<table[\s>]/i.test(k.html) && /对比|比较|vs/i.test(k.text); }],
+    ['step_ready',3,'可直接被取用的步骤清单','grounding','K',function(k){ return /<ol[\s>]/i.test(k.html) || /第[一二三四五1-5]步|步骤\s*[1-9]/.test(k.text); }],
+    ['snippet_block',4,'要点块 / 摘要块','grounding','K',function(k){ return /class=["'][^"']*(summary|keypoint|takeaway|capsule|tldr|highlight)[^"']*["']/i.test(k.html); }],
+    ['multi_format',3,'同一结论有多种形态','grounding','K',function(k){
+      var f = 0;
+      if (/<ul[\s>]|<ol[\s>]/i.test(k.html)) f++;
+      if (/<table[\s>]/i.test(k.html)) f++;
+      if (/<blockquote/i.test(k.html)) f++;
+      if (/<dl[\s>]/i.test(k.html)) f++;
+      if (/<h[23][\s>]/i.test(k.html)) f++;
+      return f >= 3;
+    }],
+
+    /* ===== 08 监测与复现 ===== */
+    ['lastmod_machine',4,'机器可读的更新时间','monitor','S',function(k){ return /"dateModified"\s*:/.test(k.ldRaw) || /<time[^>]+datetime=/i.test(k.html) || /article:modified_time/i.test(k.html); }],
+    ['canonical_match',6,'canonical 与真实地址一致','monitor','G',function(k){
+      var m = k.html.match(/<link[^>]+rel=["']canonical["'][^>]*>/i);
+      if (!m) return false;
+      var h = (m[0].match(/href=["']([^"']+)["']/i)||[])[1] || '';
+      if (!h) return false;
+      if (!k.host) return /^https?:\/\//i.test(h) || h.charAt(0) === '/';
+      try { return new URL(h).hostname === k.host; } catch(e){ return false; }
+    }],
+    ['changelog',3,'更新记录 / 变更说明','monitor','T',function(k){ return /更新记录|更新日志|变更记录|changelog|版本历史/i.test(k.text); }],
+    ['sitemap_fresh',3,'站点地图整体保持更新','monitor','M',function(k){
+      if (k.files.sitemap == null) return null;
+      var n = k.smLocs.length, w = (k.sitemap.match(/<lastmod>/gi)||[]).length;
+      return n > 0 && w / n >= 0.8;
+    }],
+    ['verify_meta',3,'站长平台验证已接入','monitor','I',function(k){ return /google-site-verification|msvalidate\.01|baidu-site-verification|sogou_site_verification/i.test(k.html); }],
+    ['feed',3,'RSS / Atom 订阅源','monitor','G',function(k){ return /type=["']application\/(rss|atom)\+xml["']/i.test(k.html); }],
+    ['redirect_chain',4,'无多级跳转与软 404','monitor','E',function(k){ return null; }],
+    ['cache_headers',3,'压缩与缓存策略到位','monitor','E',function(k){ return null; }],
+    /* ===== 扩展检查点（覆盖移动端 / 链路细节，可离线或联网判定） ===== */
+    ['meta_refresh',3,'无 meta refresh 自动跳转','crawl','E',function(k){ return !/<meta[^>]+http-equiv=["']refresh["']/i.test(k.html); }],
+    ['secure_links',3,'内链不混用 http/https','crawl','E',function(k){ return !/href=["']http:\/\//i.test(k.html); }],
+    ['nofollow_ctrl',3,'外链 nofollow 使用得当','crawl','E',function(k){
+      if (k.ext.length <= 3) return true;
+      return /rel=["'][^"']*nofollow/i.test(k.html);
+    }],
+    ['lang_attr',3,'html 声明 lang 属性','protocol','G',function(k){ return /<html[^>]+lang=["'][a-z-]+["']/i.test(k.html); }],
+    ['og_image',2,'og:image 分享图存在','protocol','G',function(k){ return /<meta[^>]+property=["']og:image["']/i.test(k.html); }],
+    ['viewport',4,'移动端 viewport 声明','semantic','G',function(k){ return /<meta[^>]+name=["']viewport["']/i.test(k.html); }],
+    ['semantic_tags',3,'语义化 nav/header/footer/main','semantic','G',function(k){
+      var tags = ['<nav','<header','<footer','<main','<article','<section'];
+      return tags.filter(function(t){ return k.html.indexOf(t) >= 0; }).length >= 2;
+    }],
+    ['link_text',3,'链接锚文字可读','semantic','G',function(k){ return !/<a\b[^>]*>\s*(点击这里|点击此处|点此|click here|here|read more)\s*<\/a>/i.test(k.html); }],
+    ['lazy_img',2,'图片懒加载','semantic','G',function(k){ return k.imgs.length === 0 || /loading=["']lazy["']/i.test(k.html); }],
+    ['pagination',2,'长列表分页/加载更多','semantic','G',function(k){ return /分页|下一页|加载更多|pagination|page\s*\d/i.test(k.html); }],
+    ['logo_alt',3,'logo 图片 alt 含品牌名','entity','T',function(k){
+      if (!k.brand) return false;
+      var logo = (k.html.match(/<img\b[^>]*>/gi)||[]).filter(function(i){ return /logo|brand/i.test(i); });
+      return logo.length > 0 && logo.some(function(i){ return i.indexOf(k.brand) >= 0; });
+    }],
+    ['tagline',3,'一句话定位/口号','entity','T',function(k){ return /slogan|tagline|口号|定位|使命|愿景|我们致力于|我们的使命/i.test(k.html); }],
+    ['social_link',3,'站内链接到社交主页','entity','S',function(k){ return /github\.com|linkedin\.com|zhihu\.com|weibo\.com|mp\.weixin\.qq\.com|公众号|抖音|bilibili\.com/i.test(k.html); }],
+    ['analytics_meta',3,'有统计/埋点标识','monitor','I',function(k){ return /hm\.baidu\.com|googletagmanager|gtag\(|analytics|cnzz|umeng|百度统计|google-analytics/i.test(k.html); }],
+    ['updated_signal',3,'页面含近期更新信号','monitor','G',function(k){ return /20(2[4-9])\s*年|最近更新|近期更新|updated\s+20(2[4-9])/i.test(k.html); }]
+  ];
+
+  var GROUPS = {
+    crawl:'抓取与索引',
+    protocol:'协议与指令',
+    structure:'结构化数据',
+    semantic:'语义与抽取',
+    entity:'实体与一致',
+    evidence:'证据与可信',
+    grounding:'引用就绪',
+    monitor:'监测与复现'
+  };
+  var GROUP_ORDER = ['crawl','protocol','structure','semantic','entity','evidence','grounding','monitor'];
+
+  /* 启发式项未命中时给半分 */
+  var PARTIAL_ON_FAIL = new Set([
+    'cn_bots','media_sitemap','q_headings','direct_answer','list_table','compare_content',
+    'chunk_selfcontained','content_depth','img_alt','biz_boundary','cite_sources',
+    'stat_specific','expert_quote','provenance','dated_freshness','third_party',
+    'no_kw_stuff','named_contact','unique_data','number_claim','scope_limit',
+    'compare_ready','step_ready','snippet_block','multi_format','changelog','feed',
+    'nofollow_ctrl','link_text','pagination','tagline','social_link','analytics_meta','updated_signal'
+  ]);
+
+  /* ---------- 修复建议库：每条规则对应一句可执行的修改意见 ---------- */
+  /* 建议文案统一为「说人话 → 怎么改 → 什么时候不用管」。
+     注意：文案里不要写字面的 <script type=...> 标签，
+     否则会被结构化数据提取当成真节点，导致解析误报。 */
+  var ADVICE = {
+    /* 抓取与索引 */
+    https:'还没全站上锁。安全链接是机器信任的起点。做法：申请证书、全站改 https，并把 http 永久跳转过去。',
+    robots_exists:'网站没放「机器人须知」文件，爬虫只能自己猜哪些能看。做法：根目录放一个 robots.txt，确保浏览器直接打开能看见内容。',
+    ai_bots_allowed:'robots.txt 把 AI 爬虫关在门外了，等于说「别来抓我」。做法：找到 Disallow: / 那行，把 GPTBot、ClaudeBot、PerplexityBot 等改成 Allow。注意：放不放行是商业决策。',
+    ai_bot_roles:'没区分 AI 抓取器的用途。训练、搜索索引、用户实时访问是三件事，分开写才能只放行你想要的。做法：按用途分组写 User-agent 段。注意：屏蔽训练类可能保护内容，也可能降低引用机会。',
+    cn_bots:'中文 AI 抓取器被挡了，国内用户用的 AI 大多走百度、字节的爬虫。做法：在 robots.txt 放行 Baiduspider、Bytespider、Sogou。',
+    sitemap_decl:'有站点地图却没告诉爬虫在哪，等于写了目录没贴门口。做法：robots.txt 末尾加一行 Sitemap: 你的域名/sitemap.xml。',
+    sitemap_valid:'站点地图格式机器读不出来。做法：用标准 XML，每个网址用 loc 标签包起来；一般让建站工具自动生成。',
+    sitemap_lastmod:'站点地图没写更新时间，爬虫不知道哪些页面变了。做法：每个网址加更新时间字段，改版时同步改。',
+    media_sitemap:'图片和视频没进站点地图，做图集或视频站尤其影响收录。做法：单独建图片/视频 sitemap，通常用插件生成。',
+    noindex_conflict:'页面自己写着「别收录我」，和你想被引用的目标冲突。做法：删掉 noindex。例外：后台页、测试页确实该保留。',
+    page_weight:'首页太重，机器抓起来费劲。做法：压缩图片、精简内联脚本，首屏 HTML 控制在 1MB 内；配图建议转 WebP。',
+    meta_refresh:'页面用自动跳转，机器不一定跟着走。做法：改用服务端 301/302 跳转或前端路由。',
+    secure_links:'站内链接混用了 http 和 https，会造成重复页面。做法：站内链接统一 https 或相对路径。',
+    nofollow_ctrl:'外链没做标记，可能把权重传给不可信站点。做法：广告、付费、用户生成的链接加 nofollow。',
+    /* 协议与指令 */
+    llms_txt:'没给 AI 准备「网站说明书」。这不是入选 AI 答案的硬条件，但能降低理解成本。做法：根目录新建 llms.txt，第一行写 # 站点名，下面用 ## 分区列核心链接。',
+    llms_summary:'llms.txt 缺一句话简介，机器打不开就不知道你是谁。做法：标题下加一行以 > 开头的引用，写清定位。',
+    llms_sections:'llms.txt 没分节没链接，光有名字不够。做法：用 ## 分几个区，每节用 Markdown 链接列出核心页面。',
+    llms_full:'缺完整内容版。llms.txt 是目录，llms-full.txt 是全文。做法：内容不多可不做；做了就要和正文同步，别留过期副本。',
+    llms_fresh:'llms.txt 没写更新时间，机器无法判断说明是否过时。做法：末尾加一行 updated: 年-月-日。',
+    md_twin:'没提供纯文字版网页，AI 读 Markdown 比读 HTML 省事。做法：生成同内容的 md 文件，页面头部加 alternate 声明。注意：不能长期同步就别加，指向空文件是坏信号。',
+    agents_md:'没告诉智能体哪些能访问。做法：根目录放 AGENTS.md，写清允许范围和约定；小站可跳过。',
+    content_signal:'没声明内容使用偏好。做法：在 robots.txt 或响应头声明 Content-Signal。注意：这是较新提案，支持有限，不做不影响基本收录。',
+    meta_snippet:'页面禁止了摘要，等于亲手关掉被 AI 引用的可能。做法：检查 meta robots，删掉 nosnippet、nocache、noarchive。',
+    social_meta:'社交分享时信息不全，影响转发到微信、知乎时的展示。做法：补 og 标题、描述、图片和 twitter 卡片。',
+    lang_attr:'没告诉机器页面语言，中文页可能被当英文处理。做法：在 html 标签加 lang="zh-CN"。',
+    og_image:'缺分享图，链接转发时没预览，点击率低。做法：补一张分享图，建议 1200×630。',
+    /* 结构化数据 */
+    jsonld_present:'页面没写结构化数据——这是给机器看的名片，说明你是谁、内容是什么。做法：在页面头部加一段结构化数据脚本，从 Organization 和 WebSite 写起。',
+    jsonld_valid:'结构化数据有语法错误，机器读不出来。常见原因是尾随逗号、中文标点、写了注释。做法：把内容复制到 JSON 校验器，改到零错误。',
+    graph_entity:'数据没把实体串成关系图，机器不知道公司和网站是同一个主体。做法：用 graph 列出公司、网站、页面等节点，每个给固定 id，节点之间互相引用。',
+    org_ld:'没声明「这个网站属于哪家公司」。做法：加 Organization 节点，写清名称、网址、logo；公司名要和营业执照一致。',
+    website_ld:'没声明网站本身。做法：加 WebSite 节点，关联到你的 Organization。',
+    article_ld:'文章页没做文章标记。有博客或新闻的话，给每篇加 Article，写清标题、作者、日期，AI 引用时能给出准确出处。例外：纯产品首页不用加。',
+    faqpage_ld:'有问答内容却没配对应标记。做法：给 FAQ 配问答节点，文字必须和页面上显示的一模一样。注意：只为真实存在的问答加，别硬塞。',
+    breadcrumb_ld:'没告诉机器页面在网站里的位置。做法：加面包屑节点，列出「首页 → 栏目 → 当前页」。',
+    person_ld:'没声明作者或负责人是谁。做法：加 Person 节点，写姓名、职务、简介，并关联到内容或公司。',
+    service_ld:'没标明你卖的是什么。做法：给产品或服务加节点，写清名称和简介。',
+    sameas_ld:'公司身份没有可验证的外部链接。做法：在 Organization 里加 sameAs，填已认证的知乎、公众号、企查查等。注意：只填真实存在的，编造比没有更糟。',
+    howto_ld:'步骤型内容没做标记。有教程或操作指南的话，用步骤节点标注每一步，AI 更容易直接取用。',
+    ld_id_ref:'各节点没关联起来。做法：给每个节点加固定标识，并在节点间互相引用，形成可追溯的关系网。',
+    /* 语义与抽取 */
+    h1_single:'页面主标题不止一个，机器会困惑哪个才是主题。做法：每页只留一个 H1，其余降到 H2/H3。',
+    heading_order:'标题层级跳级了，机器读不出结构。做法：按 H1 → H2 → H3 逐级递进。',
+    q_headings:'标题不是问句。用户怎么问、标题怎么写，才更容易被匹配到。做法：改成「AI 落地第一步是什么？」这类问句。',
+    direct_answer:'回答绕圈子，AI 喜欢先给结论。做法：每个小节第一句直接给答案，后面再展开。',
+    list_table:'要点堆成大段文字，机器难拆、人也不爱读。做法：改成列表或表格。',
+    faq_block:'没做问答区块。用户常问的问题直接列出来，是很好的引用素材。做法：加 FAQ 区块，用问句当标题。',
+    faq_hub:'FAQ 散在各页。做法：聚合成独立专题页并互链。内容少可跳过。',
+    compare_content:'缺对比型内容。用户爱问「A 和 B 有什么区别」，这类内容容易被引用。做法：补一篇对比或参数表。',
+    chunk_selfcontained:'段落之间指代太多，AI 摘走一段后「它」「这个」会失去对象。做法：每段尽量自包含，把关键名词写全。',
+    table_semantic:'表格没写表头，机器分不清哪列是什么。做法：用表头标签和表格标题。',
+    img_alt:'图片缺文字说明，AI 看不见图只能读 alt。做法：给每张图补描述，说明图里是什么。',
+    content_depth:'正文太薄，机器认为没什么可引用。做法：把核心话题写透，不少于 500 字。注意：凑字数没用，要写实质内容。',
+    viewport:'没声明移动端适配。做法：加 viewport 声明；建站工具一般默认带，没有就手动补。',
+    semantic_tags:'页面用的都是通用标签。做法：用语义化标签组织结构，让机器一眼分清导航、正文、页脚。',
+    link_text:'链接文字是「点击这里」，机器看不出点过去是什么。做法：改成「查看案例」「下载白皮书」这类描述性文字。',
+    lazy_img:'图片一次性全加载，拖慢首屏。做法：给非首屏图片加懒加载属性。',
+    pagination:'长列表一页塞太多。做法：做分页或「加载更多」。内容少可跳过。',
+    /* 实体与一致 */
+    brand_name:'品牌名写法不统一，机器可能当成三个不同主体。做法：标题、正文、图片说明统一用同一个名字，定好全称还是简称后全站替换。',
+    org_full_name:'没写工商全称，机器无从核验主体。做法：页脚或关于页写出营业执照上的全称。',
+    contact_visible:'找不到联系方式，影响可信度。做法：给出电话、邮箱或微信，至少留一个。',
+    address_visible:'没有可核验地址。做法：写出真实办公地址，或在结构化数据里加地址节点。',
+    sameas_visible:'页面上看不到外部身份链接。做法：页脚放知乎、公众号、企查查等主页链接，只放真实存在的。',
+    owner_page:'没介绍负责人是谁。做法：给作者或创始人一个独立介绍页，写清背景资历。',
+    brand_definition:'没一句话说清你们是谁。做法：首页用一句话写明「我们是谁、做什么、服务谁」。',
+    biz_boundary:'没说清适用边界，AI 可能把服务推荐给不合适的客户。做法：写明适合谁、不适合谁、有什么前提。',
+    nap_consistent:'各平台公司信息可能不一致，这需要人工核对，工具查不了。做法：把官网、企查查、公众号上的名称和地址电话对齐。',
+    kg_presence:'百科或知识库里查不到你，也需人工处理。做法：试试百度百科、企查查，但要有第三方来源才建得成。',
+    logo_alt:'logo 图片说明写的是「logo」，机器读到两个字没有信息。做法：改成「品牌名 + 一句说明」。',
+    tagline:'缺一句定位口号。做法：给一句能说明业务的话，放在标题或首屏。',
+    social_link:'页面没链到社交主页。做法：页脚放公众号、知乎等可验证的主页链接。',
+    /* 证据与可信 */
+    author_visible:'内容没署名，谁写的、什么资历无从判断。做法：标注作者姓名和背景。',
+    author_link:'作者和内容没关联。做法：在结构化数据里用作者属性把文章关联到作者节点。',
+    cite_sources:'结论没有来源，有出处的说法更容易被信任。做法：给关键结论加权威来源外链。',
+    stat_specific:'用了「很多」「大幅」这类模糊词，机器无法引用。做法：换成具体数字，比如「效率提升 40%」。',
+    expert_quote:'没有引用原话。论文实证表明引语能提升生成式答案里的可见度。做法：加入专家原话，注明出处。',
+    provenance:'数据没标出处。做法：在数字旁写明来源，比如「数据来自 2025 年行业报告」。',
+    dated_freshness:'没写发布日期，机器无法判断内容新旧。做法：明示发布或更新日期，并定期更新。',
+    credentials:'资质证书没公开。做法：展示真实可核验的认证和获奖信息。注意：证书编号只有真实可查才写。',
+    third_party:'缺第三方背书，自夸不如别人说。做法：补充客户案例、媒体报道、行业奖项。',
+    filing_cn:'页脚没备案号，这是国内站点的基本可信信号。做法：公示 ICP 和公安备案号。',
+    no_kw_stuff:'关键词堆砌明显，既伤可读性也被算法反感。做法：删掉机械重复的词，按自然语言重写。',
+    named_contact:'只有表单没有具体人。做法：给出对接人姓名、职务和联系方式。',
+    /* 引用就绪 */
+    citable_def:'核心概念缺定义句，给 AI 一句能整段摘走的话引用率更高。做法：每个概念写一句「X 是指……」，结论放句首。',
+    unique_data:'没有独家内容，全网都有的话 AI 没理由引用你。做法：加入自研数据、实测结果、原创方法论。',
+    number_claim:'结论没数字支撑。做法：让关键结论带上具体数字。',
+    entity_bound:'结论没有明确主语，AI 摘走后不知道是谁说的。做法：用品牌名当主语，比如「某某专注企业 AI 落地」。',
+    scope_limit:'没说边界条件，容易被误引到不适用的场景。做法：说明适用前提和局限。',
+    compare_ready:'对比内容散在文字里。做法：做成表格，AI 能直接取用。',
+    step_ready:'步骤写在段落里。做法：用有序列表或「第 1 步」标注。',
+    snippet_block:'没有要点摘要。做法：提炼一个精简区块，给 AI 一个可直接引用的版本。',
+    multi_format:'同一结论只有一种形态。做法：同时用列表、表格、问答表述，增加被摘取的机会。',
+    /* 监测与复现 */
+    lastmod_machine:'更新时间机器读不到。做法：在结构化数据加更新时间字段，或用时间标签标注。',
+    canonical_match:'没声明 canonical，多个网址指向同一内容时机器不知道以哪个为准。做法：加 canonical 指向正式地址。',
+    changelog:'没有更新记录。做法：维护一个「更新记录」区块，方便复测时对照。',
+    sitemap_fresh:'站点地图里多数网址没更新时间。做法：八成以上网址加更新时间，改版后同步改。',
+    verify_meta:'站长平台没验证，看不到抓取和引用数据。做法：接入 Google、Bing、百度站长平台。',
+    feed:'没有订阅源，影响内容被持续发现。做法：提供 RSS。内容不常更新可跳过。',
+    redirect_chain:'有多级跳转或软 404，需服务端配合。做法：让每个网址一步到位返回 200。',
+    cache_headers:'压缩和缓存没配好，需服务端配合。做法：开启压缩，设置合理缓存头。',
+    analytics_meta:'没有统计埋点，无法量化改进效果。做法：接入百度统计或 GA。',
+    updated_signal:'页面没有近期更新信号，显得疏于维护。做法：标注「最近更新」时间。'
+  };
+
+  /* ---------- 工具函数 ---------- */
+  function textOf(html){
+    return html.replace(/<script[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ');
+  }
+  function stripTags(s){ return s.replace(/<[^>]+>/g,'').trim(); }
+  function byteLen(s){ try { return new TextEncoder().encode(s).length; } catch(e){ return s.length; } }
+  function escRe(s){ return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); }
+  function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function has(k){
+    var list = Array.prototype.slice.call(arguments,1);
+    return list.some(function(x){ return k.types.has(x); });
+  }
+  function collectTypes(node,out){
+    if (Array.isArray(node)) { node.forEach(function(x){ collectTypes(x,out); }); return; }
+    if (!node || typeof node !== 'object') return;
+    var t = node['@type'];
+    if (t) (Array.isArray(t)?t:[t]).forEach(function(v){ if (typeof v === 'string') out.add(v); });
+    if (node['@graph']) collectTypes(node['@graph'],out);
+  }
+  function nodeCount(node){
+    var n = 0;
+    (function walk(x){
+      if (Array.isArray(x)) { x.forEach(walk); return; }
+      if (!x || typeof x !== 'object') return;
+      if (x['@type']) n++;
+      if (x['@graph']) walk(x['@graph']);
+    })(node);
+    return n;
+  }
+  function headingOk(html){
+    var m = html.match(/<h([1-6])[\s>]/gi) || [];
+    if (!m.length) return false;
+    var hi = m.map(function(x){ return parseInt(x.replace(/[^\d]/g,''),10); });
+    for (var i=1;i<hi.length;i++){ if (hi[i]-hi[i-1] > 1) return false; }
+    return true;
+  }
+  function qHeadCount(heads){
+    var q = ['什么','如何','怎么','为什么','是否','能否','哪些','多少','which','how','what','why','can','should'];
+    return heads.filter(function(h){
+      var v = stripTags(h).toLowerCase();
+      return q.some(function(w){ return v.indexOf(w) >= 0; });
+    }).length;
+  }
+  function bigramRatio(plain){
+    if (plain.length < 200) return 0;
+    var m = {}, max = 0;
+    for (var i=0;i<plain.length-1;i++){ var g = plain.substr(i,2); m[g] = (m[g]||0)+1; }
+    for (var k2 in m) { if (m[k2] > max) max = m[k2]; }
+    return max / plain.length;
+  }
+
+  /* ---------- 上下文 ---------- */
+  function buildCtx(html, files, url){
+    var robots = files.robots || '', sitemap = files.sitemap || '', llms = files.llms || '',
+        llmsFull = files.llmsFull || '', agents = files.agents || '';
+    var text = textOf(html), plain = text.replace(/\s+/g,'');
+    var host = '';
+    try { host = new URL(url).hostname; } catch(e){ host = ''; }
+    var heads = html.match(/<h[1-6][^>]*>[\s\S]*?<\/h[1-6]>/gi) || [];
+    var imgs = html.match(/<img\b[^>]*>/gi) || [];
+    var titleM = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+    var title = titleM ? stripTags(titleM[1]) : '';
+    /* 品牌名不一定在标题第一段，取「标题分段中在正文出现最多」的那段 */
+    var segs = title.split(/[|\-–—·:：,，/]/).map(function(x){ return x.trim(); }).filter(function(x){ return x.length >= 2; });
+    var brand = segs[0] || '', best = -1;
+    segs.forEach(function(sg){
+      var n = plain.split(sg).length - 1;
+      if (n > best){ best = n; brand = sg; }
+    });
+
+    /* 用 DOMParser 只取真正的 <script type="application/ld+json"> 节点。
+       不能用正则匹配源码：页面 JS 里的建议文案含有该标签字符串，会被误当成一个块，
+       导致「JSON-LD 全部可解析」永远误报失败。 */
+    var blocks = [], parseOk = 0, totalBlocks = 0;
+    try {
+      var parsed = new DOMParser().parseFromString(html, 'text/html');
+      var nodes = parsed.querySelectorAll('script[type="application/ld+json"]');
+      totalBlocks = nodes.length;
+      Array.prototype.forEach.call(nodes, function(node){
+        try { blocks.push(JSON.parse(node.textContent.trim())); parseOk++; } catch(e){}
+      });
+    } catch(e){ totalBlocks = 0; }
+    var types = new Set();
+    blocks.forEach(function(b){ collectTypes(b,types); });
+
+    var smLocs = (sitemap.match(/<loc>[\s\S]*?<\/loc>/gi) || []).map(function(x){ return stripTags(x); });
+    var paras = (html.match(/<p\b[^>]*>[\s\S]*?<\/p>/gi) || []).map(function(p){ return stripTags(p); });
+    var ext = host
+      ? (html.match(new RegExp('href=["\']https?:\\/\\/(?!'+escRe(host)+')[^"\']+["\']','gi')) || [])
+      : (html.match(/href=["']https?:\/\/[^"']+["']/gi) || []);
+
+    return {
+      html:html, text:text, plain:plain, files:files, url:url, host:host, title:title, brand:brand,
+      robots:robots, sitemap:sitemap, llms:llms, llmsFull:llmsFull, agents:agents,
+      heads:heads, imgs:imgs, paras:paras, ext:ext, smLocs:smLocs,
+      blocks:blocks, types:types, ldRaw:JSON.stringify(blocks),
+      parseOk:parseOk, totalBlocks:totalBlocks
+    };
+  }
+
+  /* ---------- 主流程 ---------- */
+  /* 维度覆盖率门槛：低于此比例说明该项根本没测到，整维标「待核验」而非虚高记分 */
+  var COVERAGE_MIN = 0.4;
+
+  function audit(html, files, url){
+    var k = buildCtx(html, files, url);
+    /* 正文过薄（空页面 / 纯 JS 渲染壳）不给「部分」半分，只按未通过计 */
+    var thin = k.plain.length < 200;
+    var results = RULES.map(function(r){
+      var v;
+      try { v = r[5](k); } catch(e){ v = null; }
+      var status = (v === null || v === undefined) ? 'na'
+        : (v ? 'pass' : (PARTIAL_ON_FAIL.has(r[0]) && !thin ? 'partial' : 'fail'));
+      return {id:r[0], name:r[2], weight:r[1], group:r[3], basis:r[4], advice:ADVICE[r[0]]||'', status:status};
+    });
+
+    var groups = {};
+    GROUP_ORDER.forEach(function(g){
+      var items = results.filter(function(x){ return x.group === g; });
+      var it = items.filter(function(x){ return x.status !== 'na'; });
+      var got = it.reduce(function(a,x){ return a + (x.status==='pass' ? x.weight : (x.status==='partial' ? Math.floor(x.weight/2) : 0)); },0);
+      var w = it.reduce(function(a,x){ return a + x.weight; },0);
+      var cov = items.length ? it.length / items.length : 0;
+      groups[g] = {
+        label:GROUPS[g],
+        score: (w && cov >= COVERAGE_MIN) ? Math.round(100*got/w) : null,
+        total:items.length,
+        judged:it.length,
+        coverage:Math.round(cov*100)
+      };
+    });
+
+    /* 总分 = 已判定维度的等权平均；覆盖率不足的维度不进平均，也不假装 0 分 */
+    var scoredGroups = GROUP_ORDER.filter(function(g){ return groups[g].score !== null; });
+    var score = scoredGroups.length
+      ? Math.round(scoredGroups.reduce(function(a,g){ return a + groups[g].score; },0) / scoredGroups.length)
+      : 0;
+
+    var counts = {pass:0,partial:0,fail:0,na:0};
+    results.forEach(function(x){ counts[x.status]++; });
+    var judged = results.filter(function(x){ return x.status !== 'na'; }).length;
+
+    return {
+      score:score, results:results, groups:groups, counts:counts,
+      judged:judged, total:results.length,
+      dims:scoredGroups.length, skipped:GROUP_ORDER.length - scoredGroups.length
+    };
+  }
+
+  /* =========================================================
+     品牌 GEO 体检：独立于网站体检的规则集
+     计分只覆盖「站内实体信号」与「站外证据验证」；
+     「 AI 平台可见性」无公开 API、结果概率性，只出人工清单不计分。
+     ========================================================= */
+  var BRAND_GROUPS = {onsite:'站内实体信号', offsite:'站外证据验证'};
+  var BRAND_ORDER = ['onsite','offsite'];
+  var BRAND_RULES = [
+    /* 站内实体信号：品牌名、实体、定义、背书 */
+    ['b_title',7,'品牌名出现在页面标题','onsite','T',function(k){ return k.title.toLowerCase().indexOf(k.brand.toLowerCase()) >= 0; }],
+    ['b_h1',6,'品牌名出现在 H1','onsite','G',function(k){ return (k.html.match(/<h1[^>]*>[\s\S]*?<\/h1>/i)||[''])[0].toLowerCase().indexOf(k.brand.toLowerCase()) >= 0; }],
+    ['b_org',9,'Organization 结构化数据','onsite','S',function(k){ return /"@type"\s*:\s*"(Organization|Corporation|LocalBusiness)"/i.test(k.ldRaw); }],
+    ['b_sameas',9,'sameAs 外部身份链接','onsite','S',function(k){ return /"sameAs"/i.test(k.ldRaw); }],
+    ['b_product',7,'产品 / 服务实体声明','onsite','S',function(k){ return /"(Product|Service|SoftwareApplication|Course|Offer)"/i.test(k.ldRaw); }],
+    ['b_person',5,'负责人 / 作者实体','onsite','S',function(k){ return /"@type"\s*:\s*"Person"/i.test(k.ldRaw); }],
+    ['b_define',7,'一句话说清品牌是什么','onsite','K',function(k){ return /(是一家|专注于|致力于|是.{0,12}(平台|服务商|公司|工具)|提供.{0,20}服务)/.test(k.plain); }],
+    ['b_fullname',5,'工商全称可核验','onsite','T',function(k){ return /有限公司|股份有限公司|Inc\.|Ltd\.?|LLC/.test(k.html); }],
+    ['b_credential',6,'资质 / 认证公开展示','onsite','T',function(k){ return /认证|资质|证书|certif/i.test(k.plain); }],
+    ['b_mention',5,'官网正文多次提及品牌','onsite','K',function(k){ return k.site && k.site.mentionCount >= 3; }],
+    ['b_canonical',4,'canonical 已声明','onsite','G',function(k){ return !!(k.site && k.site.hasCanonical); }],
+    ['b_achievement',6,'经营实力可核验','onsite','T',function(k){
+      return /(销量|市场份额|行业.{0,6}(第一|领先|领军)|排名第一|荣获|获奖|认证|出口.{0,10}(国家|地区)|服务.{0,6}(家|个|万).{0,4}(客户|企业)|国家标准|瞪羚|绿色工厂)/i.test(k.plain);
+    }],
+
+    /* 站外证据验证：用户提供的链接必须真实可达且提到品牌 */
+    /* 未提供证据链接 = 没测，不是做得差 → 返回 null 标待核验，整组不进平均 */
+    ['e_count',9,'至少提供 3 个站外证据链接','offsite','T',function(k){ if (!k.evidence.length) return null; return k.evidence.length >= 3; }],
+    ['e_alive',9,'证据链接可达（≥80%）','offsite','E',function(k){
+      if (!k.evidence.length) return null;
+      return k.evidence.filter(function(x){ return x.ok && x.status >= 200 && x.status < 400; }).length / k.evidence.length >= 0.8;
+    }],
+    ['e_mention',10,'证据页确实提到品牌（≥60%）','offsite','T',function(k){
+      if (!k.evidence.length) return null;
+      return k.evidence.filter(function(x){ return x.ok && x.mention; }).length / k.evidence.length >= 0.6;
+    }],
+    ['e_domains',8,'证据来自多个独立域名','offsite','T',function(k){
+      if (!k.evidence.length) return null;
+      var d = k.evidence.filter(function(x){ return x.ok; }).map(function(x){ return hostOf(x.url); });
+      return new Set(d).size >= 3;
+    }],
+    ['e_thirdparty',9,'有非自有域名的第三方证据','offsite','T',function(k){
+      if (!k.evidence.length) return null;
+      var own = hostOf(k.siteUrl);
+      return k.evidence.some(function(x){ return x.ok && hostOf(x.url) !== own; });
+    }],
+    ['e_wiki',7,'有百科 / 知识库条目','offsite','T',function(k){
+      if (!k.evidence.length) return null;
+      return k.evidence.some(function(x){ return x.ok && /baike|wikipedia|wikidata|百科/i.test(hostOf(x.url)); });
+    }],
+    ['e_media',7,'有媒体报道类证据','offsite','T',function(k){
+      if (!k.evidence.length) return null;
+      return k.evidence.some(function(x){ return x.ok && /news|media|36kr|jiemian|ithome|caixin|tech|report/i.test(hostOf(x.url)); });
+    }],
+    ['e_social',6,'有社交 / 内容平台主页','offsite','T',function(k){
+      if (!k.evidence.length) return null;
+      return k.evidence.some(function(x){ return x.ok && /zhihu|weibo|linkedin|xiaohongshu|bilibili|weixin|douyin|juejin/i.test(hostOf(x.url)); });
+    }],
+    ['e_case',6,'有客户案例 / 合作方提及','offsite','T',function(k){
+      if (!k.evidence.length) return null;
+      var own = hostOf(k.siteUrl);
+      return k.evidence.some(function(x){ return x.ok && hostOf(x.url) !== own && x.mentionCount >= 2; });
+    }],
+    ['e_structured',4,'证据页带结构化数据','offsite','S',function(k){
+      if (!k.evidence.length) return null;
+      return k.evidence.some(function(x){ return x.ok && x.hasJsonLd; });
+    }]
+  ];
+  var BRAND_ADVICE = {
+    /* 站内实体信号：先让机器认得出「你是谁」 */
+    b_title:'品牌名没进网页标题，机器第一眼就认不出你。做法：标题写成「品牌名 | 核心业务」，别只写业务词。',
+    b_h1:'页面主标题没带品牌名。做法：H1 用「品牌名 + 一句话定位」，比如「某某 | 企业 AI 落地服务商」。',
+    b_org:'没声明「这个网站属于哪家公司」。做法：加公司主体节点，写清名称、网址、logo；名称要和营业执照一致。',
+    b_sameas:'公司身份没有可验证的外部链接。做法：在主体节点里填已认证的知乎、公众号、企查查等主页。注意：只填真实存在的，编造比没有更糟。',
+    b_product:'没标明你卖的是什么。做法：给产品或服务加结构化节点，写清名称和一句话简介。',
+    b_person:'没说负责人是谁。做法：加人物节点写姓名、职务、背景，并关联到公司。',
+    b_define:'没一句话说清你们是谁。做法：首页写「我们是一家……的公司，为……提供……」，把结论放句首。',
+    b_fullname:'没写工商全称，机器无从核验主体。做法：页脚或关于页写出营业执照上的全称。',
+    b_credential:'资质证书没公开，可信度打折。做法：展示真实可核验的认证和获奖信息；编号只有真实可查才写。',
+    b_mention:'官网正文几乎不提自己的名字，机器很难把这个品牌当成实体。做法：自然地多次写上品牌全称，别只出现一次。',
+    b_canonical:'没声明正式网址，多个地址指向同一内容时机器不知道以哪个为准。做法：加 canonical 指向官网主地址。',
+    b_achievement:'经营实力没有被写出来。销量、市场份额、行业地位、获奖、认证、服务客户数这类事实，既是用户判断依据，也是机器判断可信度的信号。做法：在官网如实写出可核验的成绩，比如「产品服务 40+ 国家」「17 项体系认证」「参与国家标准制定」。注意：只写真实可核验的，编造数据比不写更糟。',
+    /* 站外证据：别人说你，比你自己说更有用 */
+    e_count:'站外证据太少，只有官网自证。做法：至少补 3 个第三方链接——百科、权威报道、社交主页、客户案例都算。',
+    e_alive:'证据链接里有打不开的，等于白填。做法：换成能正常访问的页面，别用需要登录才看得见的链接。',
+    e_mention:'你填的链接里，多半根本没提到你的品牌——AI 只认第三方写的内容，不是你给出的空白页。做法：换成确实提到你的页面。',
+    e_domains:'证据全来自同一个网站，不算「多方印证」。做法：分散到不同平台，同一个站开 5 个页面没用。',
+    e_thirdparty:'证据全是自家页面，自证不算背书。做法：至少放一个你自己域名以外的链接。',
+    e_wiki:'百科或知识库里查不到你，这通常是机器最认的实体锚点。做法：争取一个真实条目，但要有第三方来源才建得成。',
+    e_media:'没有媒体报道类证据。做法：找一篇真实的行业报道或专访链接过来；买软文没用。',
+    e_social:'没有可验证的机构主页。做法：建知乎机构号、公众号或 LinkedIn 主页，并链接过来。',
+    e_case:'没有客户案例被第三方提及。做法：请客户在其官网或公众号写合作回顾并提到你——这比自夸有力得多。',
+    e_structured:'证据页缺少结构化数据，机器提取起来费劲。做法：优先挑选本来就有结构化标记的权威页面作证据。'
+  };
+  function hostOf(u){
+    try { return new URL(u).hostname.replace(/^www\./,''); } catch(e){ return String(u||'').slice(0,60); }
+  }
+  function auditBrand(brand, product, site, evidence, siteUrl){
+    var html = (site && site.body) || '';
+    var titleM = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+    var title = titleM ? stripTags(titleM[1]) : '';
+    var text = textOf(html);
+    var ldRaw = '';
+    try {
+      var pdoc = new DOMParser().parseFromString(html, 'text/html');
+      Array.prototype.forEach.call(pdoc.querySelectorAll('script[type="application/ld+json"]'), function(node){
+        ldRaw += node.textContent.trim();
+      });
+    } catch(e){}
+    var k = {html:html, title:title, plain:text.replace(/\s+/g,''), ldRaw:ldRaw,
+             brand:brand, product:product, site:site, evidence:evidence||[], siteUrl:siteUrl};
+    /* 官网抓取失败 = 没拿到数据，不是做得差：onsite 整组待核验，不进平均 */
+    var siteAvailable = !!(site && site.ok && html.length > 0);
+
+    var results = BRAND_RULES.map(function(r){
+      var v;
+      if (r[3] === 'onsite' && !siteAvailable) v = null;
+      else { try { v = r[5](k); } catch(e){ v = null; } }
+      var status = (v === null || v === undefined) ? 'na' : (v ? 'pass' : 'fail');
+      return {id:r[0], name:r[2], weight:r[1], group:r[3], basis:r[4], advice:BRAND_ADVICE[r[0]]||'', status:status};
+    });
+    var groups = {}, counts = {pass:0,partial:0,fail:0,na:0};
+    results.forEach(function(x){ counts[x.status]++; });
+    BRAND_ORDER.forEach(function(g){
+      var items = results.filter(function(x){ return x.group === g; });
+      var it = items.filter(function(x){ return x.status !== 'na'; });
+      var got = it.reduce(function(a,x){ return a + (x.status==='pass'?x.weight:0); },0);
+      var w = it.reduce(function(a,x){ return a + x.weight; },0);
+      var cov = items.length ? it.length/items.length : 0;
+      groups[g] = {label:BRAND_GROUPS[g], score:(w && cov>=0.4)?Math.round(100*got/w):null, total:items.length, judged:it.length, coverage:Math.round(cov*100)};
+    });
+    var scored = BRAND_ORDER.filter(function(g){ return groups[g].score !== null; });
+    var score = scored.length ? Math.round(scored.reduce(function(a,g){ return a+groups[g].score; },0)/scored.length) : 0;
+    var judged = results.filter(function(x){ return x.status!=='na'; }).length;
+    return {score:score, results:results, groups:groups, counts:counts, judged:judged, total:results.length,
+            dims:scored.length, skipped:BRAND_ORDER.length-scored.length, brand:brand, product:product};
+  }
+
+  /* ---------- DOM ---------- */
+  var files = {}, el = function(id){ return document.getElementById(id); };
+  var dropMap = {html:'f-html',robots:'f-robots',sitemap:'f-sitemap',llms:'f-llms',llmsFull:'f-llmsfull',agents:'f-agents'};
+  var stMap = {html:'st-html',robots:'st-robots',sitemap:'st-sitemap',llms:'st-llms',llmsFull:'st-llmsfull',agents:'st-agents'};
+
+  /* 页面上所有条数占位符统一由规则库填充，避免文案与实现不一致 */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rc]'), function(n){ n.textContent = RULES.length; });
+
+  Object.keys(dropMap).forEach(function(key){
+    var input = el(dropMap[key]), drop = document.querySelector('.drop[data-key="'+key+'"]');
+    if (input) input.addEventListener('change', function(){ if (input.files && input.files[0]) readFile(key, input.files[0]); });
+    if (drop && input){
+      drop.addEventListener('click', function(){ input.click(); });
+      drop.addEventListener('dragover', function(ev){ ev.preventDefault(); drop.classList.add('drag'); });
+      drop.addEventListener('dragleave', function(){ drop.classList.remove('drag'); });
+      drop.addEventListener('drop', function(ev){
+        ev.preventDefault(); drop.classList.remove('drag');
+        if (ev.dataTransfer && ev.dataTransfer.files && ev.dataTransfer.files[0]) readFile(key, ev.dataTransfer.files[0]);
+      });
+    }
+  });
+
+  function readFile(key, file){
+    var reader = new FileReader();
+    reader.onload = function(){ files[key] = String(reader.result); el(stMap[key]).textContent = file.name; el('err').textContent = ''; };
+    reader.onerror = function(){ el('err').textContent = '读取文件失败：'+file.name; };
+    reader.readAsText(file);
+  }
+
+  /* ---------- URL 抓取 ----------
+     ① 本站同源 /fetch 接口（服务端抓取，绕过 CORS；平台要求逐请求带 sharecode）
+     ② 目标同源时浏览器直连兜底
+     ③ 均失败给出精确诊断，不再笼统甩锅            */
+  var DEFAULT_SC = 'COPMYX73IH';
+  var API_BASE = 'https://borongda-ai.app.workbuddy.host';
+  function getSharecode(){
+    var m = location.search.match(/[?&]sharecode=([^&#]+)/i);
+    if (m) return decodeURIComponent(m[1]);
+    var h = location.href.match(/[?&]sharecode=([^&#]+)/i);
+    return h ? decodeURIComponent(h[1]) : DEFAULT_SC;
+  }
+  var SC = getSharecode();
+
+  function normalizeUrl(input){
+    var s = (input || '').trim();
+    if (!s) return '';
+    if (!/^https?:\/\//i.test(s)) s = 'https://' + s;
+    return s;
+  }
+  function httpGet(u, timeout){
+    return new Promise(function(resolve){
+      var done = false;
+      var timer = setTimeout(function(){ if (!done){ done = true; resolve(null); } }, timeout || 12000);
+      try {
+        fetch(u).then(function(res){
+          if (!res.ok) throw new Error('status ' + res.status);
+          return res.text();
+        }).then(function(txt){
+          if (!done){ done = true; clearTimeout(timer); resolve(txt); }
+        }).catch(function(){ if (!done){ done = true; clearTimeout(timer); resolve(null); } });
+      } catch(e){ if (!done){ done = true; clearTimeout(timer); resolve(null); } }
+    });
+  }
+
+  /* 经本站服务端接口抓取：绝对路径 + sharecode，本地 file:// 打开也能用 */
+  function viaServer(u){
+    var api = API_BASE + '/fetch?url=' + encodeURIComponent(u) + '&sharecode=' + encodeURIComponent(SC || DEFAULT_SC);
+    return httpGet(api, 18000).then(function(txt){
+      if (!txt) return null;
+      try {
+        var d = JSON.parse(txt);
+        return d && d.ok && typeof d.body === 'string' ? {html:d.body, via:'server', error:d.error||''} : null;
+      } catch(e){ return null; }
+    });
+  }
+  function viaDirect(u){
+    return httpGet(u, 12000).then(function(txt){ return txt ? {html:txt, via:'direct'} : null; });
+  }
+  function grab(u){
+    return viaServer(u).then(function(r){
+      if (r) return r;
+      return viaDirect(u).then(function(d){
+        if (d) return d;
+        return {html:null, via:'none'};
+      });
+    });
+  }
+
+  function fetchSite(url){
+    return grab(url).then(function(r){
+      if (!r || !r.html) return {html:null, via:(r&&r.via)||'none'};
+      var out = {html:r.html, via:r.via};
+      var origin = '';
+      try { origin = new URL(url).origin; } catch(e){ origin = ''; }
+      if (origin){
+        /* 派生文件同样走服务端接口，避免跨源 CORS */
+        return Promise.all(['robots','sitemap','llms','agents'].map(function(k){
+          var p = {robots:'/robots.txt', sitemap:'/sitemap.xml', llms:'/llms.txt', agents:'/AGENTS.md'}[k];
+          return grab(origin + p).then(function(g){ return {k:k, g:g}; });
+        })).then(function(arr){
+          arr.forEach(function(x){ if (x.g && x.g.html) out[x.k] = x.g.html; });
+          return out;
+        });
+      }
+      return out;
+    }).catch(function(){ return {html:null, via:'none'}; });
+  }
+
+  /* 从标题猜品牌名：按常见分隔符切，取最长的一段中文/英文短语 */
+  function guessBrand(title){
+    if (!title) return '';
+    var parts = String(title).split(/[|｜\-–—·:：,，/\\]/).map(function(x){ return x.trim(); }).filter(function(x){ return x.length >= 2 && x.length <= 24; });
+    if (!parts.length) return String(title).trim().slice(0,24);
+    return parts.reduce(function(a,b){ return b.length > a.length ? b : a; }, parts[0]);
+  }
+
+  /* 统一入口：一次点击，网站与品牌并行跑，两份分数独立呈现 */
+  el('btn-run').addEventListener('click', function(){
+    var url = normalizeUrl(el('site-url').value);
+    var brandInput = el('b-brand').value.trim();
+    var evidence = parseUrls(el('b-evidence').value);
+    el('err').textContent = '';
+
+    if (!url && !files.html){
+      el('err').textContent = '请输入网址，或展开下方「手动上传」选择首页 HTML。';
+      return;
+    }
+
+    var btn = el('btn-run');
+    btn.disabled = true; btn.textContent = '正在体检…';
+    el('err').textContent = '正在抓取页面与证据链接，请稍候…';
+
+    /* 网站侧：本地上传优先，否则服务端抓取 */
+    var siteTask = files.html
+      ? Promise.resolve({html:files.html, files:files, via:'local'})
+      : fetchSite(url).then(function(f){ return f && f.html ? {html:f.html, files:f, via:f.via} : null; });
+
+    siteTask.then(function(siteData){
+      var siteOk = !!(siteData && siteData.html);
+      var siteErr = '';
+      if (!siteOk){
+        var via = siteData ? siteData.via : 'none';
+        siteErr = via === 'none' && location.protocol === 'file:'
+          ? '本地文件打开时服务端接口不可用、浏览器又禁止跨域，请通过官网链接打开或手动上传 HTML。'
+          : '目标站抓取失败，请检查网址或手动上传 HTML。';
+      } else {
+        el('err').textContent = '网站部分抓取成功（'+(siteData.via==='server'?'服务端接口':(siteData.via==='local'?'本地文件':'浏览器直连'))+'）。';
+        render(audit(siteData.html, siteData.files, url));
+      }
+
+      /* 品牌侧：品牌名优先用输入，否则从已抓到的标题猜；再走服务端核对证据链接 */
+      var titleM = siteOk ? siteData.html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) : null;
+      var title = titleM ? stripTags(titleM[1]) : '';
+      var brand = brandInput || guessBrand(title);
+      if (!brand){
+        renderBrandNoData('未能自动识别品牌名，请手动填写后再体检。');
+        btn.disabled = false; btn.textContent = '开始体检';
+        el('result-full').classList.add('show');
+        return;
+      }
+      var bSite = url || (siteOk && siteData.files && siteData.files.html ? '' : '');
+      if (!bSite){
+        renderBrandNoData('品牌体检需要网址作锚点，请填写网址。');
+        btn.disabled = false; btn.textContent = '开始体检';
+        el('result-full').classList.add('show');
+        return;
+      }
+
+      return brandPost({brand:brand, siteUrl:bSite, evidenceUrls:evidence}).then(function(data){
+        if (!data || !data.ok){
+          renderBrandNoData('品牌侧抓取失败：'+(data && data.error ? data.error : '服务端未响应')+'。');
+        } else {
+          var suggest = (data.site && data.site.suggestion) || '';
+          if (suggest){
+            el('err').textContent = '提示：官网中未找到「'+data.brand+'」，是否指「'+suggest+'」？可修改品牌名后重新体检。';
+          }
+          var bd = auditBrand(data.brand, data.product, data.site, data.evidence, data.siteUrl);
+          renderBrand(bd, data);
+        }
+        if (siteErr) el('err').textContent = siteErr + ' 品牌部分已单独完成。';
+      });
+    }).then(function(){
+      btn.disabled = false; btn.textContent = '开始体检';
+      el('result-full').classList.add('show');
+    }).catch(function(){
+      btn.disabled = false; btn.textContent = '开始体检';
+      el('err').textContent = '体检过程出错，请重试。';
+      el('result-full').classList.add('show');
+    });
+  });
+
+  function renderBrandNoData(msg){
+    el('brand-score-box').style.display='none';
+    el('brand-counts').style.display='none';
+    el('brand-dim-list').innerHTML='<div class="dim" style="color:var(--ink3);font-size:12px">'+escHtml(msg)+'</div>';
+    el('brand-prio-list').innerHTML='';
+    el('brand-groups').innerHTML='';
+    el('brand-ev-list').innerHTML='';
+    el('brand-na-box').style.display='none';
+  }
+
+  el('btn-reset').addEventListener('click', function(){
+    files = {};
+    Object.keys(dropMap).forEach(function(k){
+      if (el(dropMap[k])) el(dropMap[k]).value = '';
+      if (el(stMap[k])) el(stMap[k]).textContent = '未选择';
+    });
+    el('site-url').value = ''; el('b-brand').value = ''; el('b-evidence').value = '';
+    el('err').textContent = '';
+    ['score-box','counts','legend','brand-score-box','brand-counts','brand-legend'].forEach(function(id){ if (el(id)) el(id).style.display='none'; });
+    el('dim-list').innerHTML='<div class="dim" style="color:var(--ink3);font-size:12px">等待体检…</div>';
+    el('brand-dim-list').innerHTML='<div class="dim" style="color:var(--ink3);font-size:12px">等待体检…</div>';
+    el('result-full').classList.remove('show');
+  });
+
+  /* ---------- 品牌体检 ---------- */
+  function brandPost(payload){
+    return new Promise(function(resolve){
+      var timer = setTimeout(function(){ resolve(null); }, 60000);
+      fetch(API_BASE + '/brand-fetch?sharecode=' + encodeURIComponent(SC || DEFAULT_SC), {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify(payload)
+      }).then(function(r){ return r.json(); }).then(function(d){
+        clearTimeout(timer); resolve(d);
+      }).catch(function(){ clearTimeout(timer); resolve(null); });
+    });
+  }
+  function parseUrls(s){
+    return String(s||'').split(/\r?\n/).map(function(x){ return x.trim(); }).filter(function(x){ return /^https?:\/\//i.test(x); }).slice(0,9);
+  }
+  function renderBrand(d, data){
+    if (!d.dims){
+      renderBrandNoData('官网与证据链接均未抓取成功，没有可判定的数据，不出分。请检查网址后重试。');
+      window.__lastBrandAudit = d;
+      return;
+    }
+    el('brand-score-box').style.display = 'block';
+    el('brand-score-num').textContent = d.score;
+    var deg = d.score*3.6;
+    el('brand-score-ring').style.background = 'conic-gradient(var(--teal-2) 0deg, var(--teal-2) '+deg+'deg, rgba(255,255,255,.08) '+deg+'deg, rgba(255,255,255,.08) 360deg)';
+    el('brand-score-caption').textContent = d.dims+' 个维度等权平均 · 已判定 '+d.judged+' / '+d.total+' 个检查点（覆盖 '+Math.round(100*d.judged/d.total)+'%）'
+      + (data.site && data.site.ok ? ' · 官网抓取成功' : ' · 官网抓取失败，站内项按未通过计');
+
+    el('brand-dim-list').innerHTML = BRAND_ORDER.map(function(g){
+      var x = d.groups[g], na = x.score === null;
+      return '<div class="dim"><span>'+x.label+'</span><div class="track"><div class="fill'+(na?' na':'')+'" style="width:'+(na?100:x.score)+'%"></div></div><em'+(na?' class="na"':'')+'>'+(na?'待核验':x.score)+'</em></div>';
+    }).join('');
+    el('brand-counts').style.display='flex'; el('brand-legend').style.display='block';
+    el('brand-counts').innerHTML = '<span class="count pass">通过 <b>'+d.counts.pass+'</b></span><span class="count fail">未通过 <b>'+d.counts.fail+'</b></span><span class="count na">待核验 <b>'+d.counts.na+'</b></span>';
+
+    var fails = d.results.filter(function(x){ return x.status === 'fail'; }).sort(function(a,b){ return b.weight-a.weight; }).slice(0,10);
+    el('brand-prio-list').innerHTML = fails.length ? fails.map(function(x){
+      return '<div class="prio"><span class="w">未过</span><span class="pt"><b>'+escHtml(x.name)+'</b>'
+        + (x.advice ? '<span class="adv">建议：'+escHtml(x.advice)+'</span>' : '')
+        + '</span><span class="pw">权重 '+x.weight+'</span></div>';
+    }).join('') : '<div class="prio"><span class="pt">全部可判定项通过。</span></div>';
+
+    var marks = {pass:'✓',fail:'✗',na:'—',partial:'◐'};
+    el('brand-groups').innerHTML = BRAND_ORDER.map(function(g){
+      var items = d.results.filter(function(x){ return x.group === g; });
+      var x = d.groups[g];
+      return '<details class="group"><summary><span>'+x.label+'（'+x.judged+'/'+x.total+' 项）</span><span class="gscore">'+(x.score===null?'待核验':x.score)+'</span></summary>'
+        + items.map(function(it){
+            var bs = SOURCES[it.basis] ? '<span class="bs-tag">依据 '+SOURCES[it.basis].s+'</span>' : '';
+            var adv = it.status==='fail' && it.advice ? '<div class="rule-advice"><b>建议：</b>'+escHtml(it.advice)+'</div>' : '';
+            return '<div class="rule-item"><div class="rule-row"><span class="mark m-'+it.status+'">'+marks[it.status]+'</span><span>'+escHtml(it.name)+bs+'</span><span class="rw">'+it.weight+'</span></div>'+adv+'</div>';
+          }).join('')+'</details>';
+    }).join('');
+
+    var ev = data.evidence || [];
+    el('brand-ev-list').innerHTML = ev.length ? ev.map(function(x){
+      if (!x.ok) return '<div class="ev-item"><span class="badge bad">抓取失败</span>'+escHtml(x.url)+' — '+escHtml(x.error||'')+'</div>';
+      var own = false;
+      try { own = new URL(x.url).hostname === new URL(data.siteUrl).hostname; } catch(e){}
+      return '<div class="ev-item"><span class="badge '+(x.mention?'good':'bad')+'">'+(x.mention?'提到品牌 '+(x.mentionCount>0?'×'+x.mentionCount:''):'未提到品牌')+'</span>'
+        + escHtml(x.url) + '<br><span style="color:var(--ink3);font-size:12px">'+(own?'自有域名 · 不算第三方证据':'第三方域名')+' · HTTP '+x.status+' · 标题：'+escHtml(x.title||'无')+' · JSON-LD：'+(x.hasJsonLd?'有':'无')+'</span></div>';
+    }).join('') : '<div class="ev-item">未填写站外证据链接，站外维度按「未通过」计。补上有真实第三方链接后复测，分数才有意义。</div>';
+
+    var nas = d.results.filter(function(x){ return x.status === 'na'; });
+    if (nas.length){
+      el('brand-na-box').style.display='block';
+      el('brand-na-box').innerHTML = '<b>待核验 '+nas.length+' 项（未计入分数）：</b><br>'+nas.map(function(x){ return x.name; }).join(' · ')
+        + '<br><span style="color:var(--ink3)">原因：官网抓取失败或证据链接无法访问。补齐后重新体检。</span>';
+    } else { el('brand-na-box').style.display='none'; }
+    window.__lastBrandAudit = d;
+  }
+
+  function render(d){
+    el('score-box').style.display = 'block';
+    el('score-num').textContent = d.score;
+    var deg = d.score*3.6;
+    el('score-ring').style.background = 'conic-gradient(var(--teal-2) 0deg, var(--teal-2) '+deg+'deg, rgba(255,255,255,.08) '+deg+'deg, rgba(255,255,255,.08) 360deg)';
+    el('score-caption').textContent = d.dims+' 个维度等权平均 · 已判定 '+d.judged+' / '+d.total+' 个检查点（覆盖 '+Math.round(100*d.judged/d.total)+'%）'
+      + (d.skipped ? '；另有 '+d.skipped+' 个维度因缺少文件未能判定，未计入总分' : '');
+
+    el('dim-list').innerHTML = GROUP_ORDER.map(function(g){
+      var x = d.groups[g], na = x.score === null;
+      return '<div class="dim"><span>'+x.label+'</span><div class="track"><div class="fill'+(na?' na':'')+'" style="width:'+(na?100:x.score)+'%"></div></div><em'+(na?' class="na"':'')+'>'+(na?'待核验':x.score)+'</em></div>';
+    }).join('');
+
+    el('counts').style.display = 'flex'; el('legend').style.display = 'block';
+    el('counts').innerHTML = '<span class="count pass">通过 <b>'+d.counts.pass+'</b></span><span class="count partial">部分 <b>'+d.counts.partial+'</b></span><span class="count fail">未通过 <b>'+d.counts.fail+'</b></span><span class="count na">待核验 <b>'+d.counts.na+'</b></span>';
+
+    var fails = d.results.filter(function(x){ return x.status === 'fail' || x.status === 'partial'; })
+      .sort(function(a,b){ return b.weight - a.weight; }).slice(0,12);
+    el('prio-list').innerHTML = fails.length ? fails.map(function(x){
+      return '<div class="prio"><span class="w'+(x.status==='partial'?' p':'')+'">'+(x.status==='partial'?'部分':'未过')+'</span>'
+        + '<span class="pt"><b>'+escHtml(x.name)+'</b>'
+        + (x.advice ? '<span class="adv">建议：'+escHtml(x.advice)+'</span>' : '')
+        + '</span><span class="pw">权重 '+x.weight+'</span></div>';
+    }).join('') : '<div class="prio"><span class="pt">全部可判定项通过，GEO 基建扎实。</span></div>';
+
+    var marks = {pass:'✓',partial:'◐',fail:'✗',na:'—'};
+    el('groups').innerHTML = GROUP_ORDER.map(function(g){
+      var items = d.results.filter(function(x){ return x.group === g; });
+      var x = d.groups[g];
+      return '<details class="group"><summary><span>'+x.label+'（已测 '+x.coverage+'% · '+x.judged+'/'+x.total+' 项）</span><span class="gscore">'+(x.score===null?'待核验':x.score)+'</span></summary>'
+        + items.map(function(it){
+            var bs = SOURCES[it.basis] ? '<span class="bs-tag">依据 '+SOURCES[it.basis].s+'</span>' : '';
+            var advice = (it.status==='fail'||it.status==='partial') && it.advice
+              ? '<div class="rule-advice"><b>建议：</b>'+escHtml(it.advice)+'</div>' : '';
+            return '<div class="rule-item"><div class="rule-row"><span class="mark m-'+it.status+'">'+marks[it.status]+'</span><span>'+escHtml(it.name)+bs+'</span><span class="rw">'+it.weight+'</span></div>'+advice+'</div>';
+          }).join('')
+        + '</details>';
+    }).join('');
+
+    var nas = d.results.filter(function(x){ return x.status === 'na'; });
+    var skippedDims = GROUP_ORDER.filter(function(g){ return d.groups[g].score === null; });
+    if (nas.length || skippedDims.length){
+      el('na-box').style.display = 'block';
+      el('na-box').innerHTML = (skippedDims.length
+          ? '<b>未计入总分的维度 '+skippedDims.length+' 个：</b>'+skippedDims.map(function(g){ return d.groups[g].label+'（已测 '+d.groups[g].coverage+'%）'; }).join(' · ')
+            + '<br><span style="color:var(--ink3)">这些维度可判定的规则不足 '+Math.round(COVERAGE_MIN*100)+'%，补齐对应文件后重测才有意义。</span><br><br>'
+          : '')
+        + (nas.length ? '<b>待核验 '+nas.length+' 项（未计入分数）：</b><br>'+nas.map(function(x){ return x.name; }).join(' · ')
+          + '<br><span style="color:var(--ink3)">原因：需联网或服务端信息才能验证（HTTP 响应头、重定向链、全渠道一致性、百科收录），或未上传 robots.txt / sitemap.xml / llms.txt / llms-full.txt / AGENTS.md 等对应文件。补齐后可重新体检。</span>' : '');
+    } else { el('na-box').style.display = 'none'; }
+    window.__lastAudit = d;
+  }
+
+  el('btn-copy').addEventListener('click', function(){
+    var d = window.__lastAudit, bd = window.__lastBrandAudit;
+    if (!d && !bd) return;
+    var label = {pass:'通过',partial:'部分',fail:'未通过',na:'待核验'};
+    var lines = ['GEO 就绪度体检报告（网站 + 品牌，两份分数独立计算）',''];
+    if (d){
+      lines.push('=== 网站就绪度：'+d.score+'/100（'+d.dims+' 维度等权平均）｜已判定 '+d.judged+'/'+d.total+' ===');
+      GROUP_ORDER.forEach(function(g){
+        lines.push('【'+d.groups[g].label+'】'+(d.groups[g].score===null?'待核验':d.groups[g].score));
+        d.results.filter(function(x){ return x.group === g; }).forEach(function(x){
+          var line = '  '+label[x.status]+'  '+x.name+'（权重 '+x.weight+'）';
+          if ((x.status==='fail'||x.status==='partial') && x.advice) line += '\n      建议：'+x.advice;
+          lines.push(line);
+        });
+      });
+      lines.push('');
+    }
+    if (bd){
+      lines.push('=== 品牌实体：'+bd.score+'/100（品牌：'+(bd.brand||'自动识别')+'）｜已判定 '+bd.judged+'/'+bd.total+' ===');
+      BRAND_ORDER.forEach(function(g){
+        lines.push('【'+bd.groups[g].label+'】'+(bd.groups[g].score===null?'待核验':bd.groups[g].score));
+        bd.results.filter(function(x){ return x.group === g; }).forEach(function(x){
+          var line = '  '+label[x.status]+'  '+x.name+'（权重 '+x.weight+'）';
+          if (x.status==='fail' && x.advice) line += '\n      建议：'+x.advice;
+          lines.push(line);
+        });
+      });
+      lines.push('AI 平台实际推荐行为无法自动测，请按页面清单人工自检。');
+      lines.push('');
+    }
+    lines.push('本报告为公开依据自查清单，非任何搜索引擎官方标准，不代表 AI 平台实际引用结果。');
+    var text = lines.join('\n');
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        el('btn-copy').textContent = '已复制报告文本';
+        setTimeout(function(){ el('btn-copy').textContent = '复制报告文本'; },1800);
+      });
+    } else { el('err').textContent = '当前环境不支持剪贴板，请手动复制。'; }
+  });
+  el('btn-top').addEventListener('click', function(){ window.scrollTo(0,0); });
+
+  /* 企业微信复制（复用首页行为，容错） */
+  var copyWx = el('copyWx');
+  if (copyWx) copyWx.addEventListener('click', function(){
+    var wx = '33057049';
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(wx).then(function(){ el('copyHint').textContent = '已复制：'+wx; });
+    } else { el('copyHint').textContent = '企业微信：'+wx; }
+  });
+
+  /* 供无头测试调用 */
+  window.__geoAudit = {audit:audit, render:render, RULES:RULES, SOURCES:SOURCES, GROUPS:GROUPS, GROUP_ORDER:GROUP_ORDER, ADVICE:ADVICE, fetchSite:fetchSite, normalizeUrl:normalizeUrl, httpGet:httpGet, viaServer:viaServer, getSharecode:getSharecode, auditBrand:auditBrand, BRAND_RULES:BRAND_RULES, BRAND_GROUPS:BRAND_GROUPS, BRAND_ORDER:BRAND_ORDER, BRAND_ADVICE:BRAND_ADVICE, renderBrand:renderBrand, guessBrand:guessBrand};
+})();
+</script>
+</body></html>

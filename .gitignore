@@ -1,0 +1,36 @@
+# 系统文件
+.DS_Store
+*.swp
+*~
+
+# 所有图片与二进制素材（仓库只存纯源码，含矢量素材）
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.ico
+*.svg
+*.pdf
+*.woff
+*.woff2
+*.ttf
+*.mp4
+*.zip
+
+# 内部工作记录与产物
+.workbuddy/
+*.genie
+
+# 品牌设计稿与生成脚本（非站点运行代码）
+brand/
+_build/
+
+# 业务资料
+HANDOVER.md
+筛选与报价表.html
+
+# 部署运行时
+node_modules/
+.env
+*.log
